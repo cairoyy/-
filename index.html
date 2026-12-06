@@ -1,0 +1,3061 @@
+<!DOCTYPE html>
+<html lang="zh-CN" __gcrremoteframetoken="a9e37ffdaf847337935f53aa1d5c0b77"><head><script data-bard-client-injected="true">(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6IjExNjRiNzdiNDMzZDdhMDAyMWI4NjE4YjhjYTU3ZTMyZGI5MWUxMTMiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwMjcwNTMxMjAwOTA2MDA3ODQ4MiIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjXzZhMzQ1M2U1MWJhYmI5MjJfaW5kZXguaHRtbC0zNTkifSwiZXhwIjoxNzk2NTYzMTk4LCJpYXQiOjE3OTY1NTk1OTgsImFsZyI6IlJTMjU2In0.YoMNzZbcQEpelA9A771wDtjfe4jyObiQ0K_A76LDJuE2_MzJUGbnAaEawV-3gWX9xz2VyndvUi-mfd7gGB9kNYypaJYTOklxUpbIp73nPwDk22p9BpDnQ2_7e3GC7LlxmHF6LMBaHoO9TR_7TeYmv6aLuYO39jbKkCLQ6_JqkxRTIhjoGeZZHCmRY2Caah_PUdZzOOwUUu5ofyf2VGBzF0mmyS5-5nXl4KOtw2H7eCc32-HqyH1tHYdxk-lxiwpRMuLhkHbgEFSAW0gVJPS1twVaZ9wo-qK2A2hZlmE3oh8Uaoo01pOLW9kq9eQiV6YQ6lbs30VailsyVD0_BJ2fdg","c_6a3453e51babb922_index.html-359")</script><script data-bard-client-injected="true">
+  document.addEventListener('input', (event) => {
+    if (event.target && (event.target.isContentEditable || event.target.hasAttribute('contenteditable'))) {
+      const clonedDoc = document.cloneNode(true);
+      const injectedScripts = clonedDoc.querySelectorAll('[data-bard-client-injected="true"]');
+      injectedScripts.forEach(el => el.remove());
+      window.parent.postMessage({
+        type: 'inlineEdit',
+        html: '<!DOCTYPE html>\n' + clonedDoc.documentElement.outerHTML
+      }, '*');
+    }
+  });
+</script><script data-bard-client-injected="true">(function(){'use strict';window.addEventListener("message",a=>{a.data&&a.data.type==="SUPPLEMENTAL_DATA_UPDATE"&&window.dispatchEvent(new CustomEvent("supplementaldataupdate",{detail:a.data.data}))});}).call(this);
+</script><script data-bard-client-injected="true">(function(){'use strict';var k=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function m(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var q=m(this);
+function r(a,b){if(b)a:{var d=q;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&k(d,a,{configurable:!0,writable:!0,value:b})}}function t(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function u(a){return t(a())}
+r("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});r("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function v(a,b){var d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);var c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var aa=(()=>{var a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){var b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let y=null;function z(a={}){return y?y:a.u?y=a.u:y=w(window.getComputedStyle(document.documentElement))}function A(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function B(a,b={}){var d;if(!(d=b.width)){d=A(a,"border-left-width");var c=A(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=A(a,"border-top-width"),c=A(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function C(a){return new Promise((b,d)=>{var c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function ba(a){return u(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function ca(a,b,d){return u(function*(){var c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return ba(c)})}
+var D=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||D(a,b)};function da(a,b){return z(b).map(d=>{var c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function E(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=aa();try{b.className=`${b.className} ${f}`}catch(h){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=da(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function F(a){return a.search(/^(data:)/)!==-1}function G(a,b,d){return u(function*(){var c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);var e=yield c.blob();return new Promise((f,g)=>{var h=new FileReader;h.onerror=g;h.onloadend=()=>{try{f(d({v:c,result:h.result}))}catch(l){g(l)}};h.readAsDataURL(e)})})}const H={};function ea(a,b,d){var c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function I(a,b,d){return u(function*(){var c=ea(a,b,d.F);if(H[c]!=null)return H[c];d.B&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());try{let f=yield G(a,d.l,({v:g,result:h})=>{b||(b=g.headers.get("Content-Type")||"");return h.split(/,/)[1]});var e=`data:${b};base64,${f}`}catch(f){e=d.o||""}return H[c]=e})};const J={R:"application/font-woff",S:"application/font-woff",O:"application/font-truetype",C:"application/vnd.ms-fontobject",J:"image/png",H:"image/jpeg",G:"image/jpeg",D:"image/gif",N:"image/tiff",M:"image/svg+xml",P:"image/webp"};function K(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function fa(a){return u(function*(){var b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):C(b)})}function ha(a,b){return u(function*(){if(a.currentSrc){var d=document.createElement("canvas");let c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return C(d)}d=a.poster;d=yield I(d,J[K(d).toLowerCase()]||"",b);return C(d)})}
+function ia(a,b){return u(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield L(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ja(a,b){return u(function*(){return D(a,HTMLCanvasElement)?fa(a):D(a,HTMLVideoElement)?ha(a,b):D(a,HTMLIFrameElement)?ia(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function ka(a,b,d){return u(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;var c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(D(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||D(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>L(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function la(a,b,d){var c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):z(d).forEach(f=>{var g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);D(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function ma(a,b){D(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function na(a,b){return u(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){let g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield L(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function L(a,b,d){return u(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ja(c,b)).then(c=>ka(a,c,b)).then(c=>{D(c,Element)&&(la(a,c,b),E(a,c,":before",b),E(a,c,":after",b),D(a,HTMLTextAreaElement)&&(c.textContent=a.value),D(a,HTMLInputElement)&&c.setAttribute("value",a.value),ma(a,c));return c}).then(c=>na(c,b)):null})};const M=/url\((['"]?)([^'"]+?)\1\)/g,oa=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,pa=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function qa(a){var b=[];a.replace(M,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!F(d))}
+function ra(a,b,d,c){return u(function*(){try{let e=d?(new URL(b,d||void 0)).toString():b,f;f=yield I(e,J[K(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function sa(a,{K:b}){return b?a.replace(pa,d=>{for(;;){let [c,,e]=oa.exec(d)||[];if(!e)return"";if(e===b)return`src: ${c};`}}):a}
+function N(a,b,d){return u(function*(){if(a.search(M)===-1)return a;var c=sa(a,d);return qa(c).reduce((e,f)=>e.then(g=>ra(g,f,b,d)),Promise.resolve(c))})};function O(a,b,d){return u(function*(){var c,e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield N(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function ta(a,b){return u(function*(){(yield O("background",a,b))||(yield O("background-image",a,b));(yield O("mask",a,b))||(yield O("-webkit-mask",a,b))||(yield O("mask-image",a,b))||(yield O("-webkit-mask-image",a,b))})}
+function ua(a,b){return u(function*(){var d=D(a,HTMLImageElement);if(d&&!F(a.src)||D(a,SVGImageElement)&&!F(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield I(c,J[K(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.h?(...h)=>{try{f(b.h(...h))}catch(l){g(l)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function va(a,b){return u(function*(){var d=w(a.childNodes).map(c=>P(c,b));yield Promise.all(d).then(()=>a)})}function P(a,b){return u(function*(){D(a,Element)&&(yield ta(a,b),yield ua(a,b),yield va(a,b))})};const Q={};function R(a){return u(function*(){var b=Q[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return Q[a]=b})}function S(a,b){return u(function*(){var d=a.cssText,c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>u(function*(){var g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return G(g,b.l,({result:h})=>{d=d.replace(f,`url(${h})`);return[f,h]})}));return Promise.all(e).then(()=>d)})}
+function T(a){if(a==null)return[];var b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function wa(a,b){return u(function*(){var d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let h=g+1;f=R(f.href).then(l=>S(l,b)).then(l=>T(l).forEach(p=>{try{e.insertRule(p,p.startsWith("@import")?h+=1:e.cssRules.length)}catch(x){}})).catch(()=>{});c.push(f)}})}catch(f){let g=a.find(h=>h.href==null)||document.styleSheets[0];e.href!=null&&c.push(R(e.href).then(h=>S(h,b)).then(h=>T(h).forEach(l=>{g.insertRule(l,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function xa(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(M)!==-1)}function ya(a,b){return u(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=yield wa(w(a.ownerDocument.styleSheets),b);return xa(d)})}
+function za(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}var d=new Set;b(a);return d}function Aa(a,b){return u(function*(){var d=yield ya(a,b),c=za(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>N(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function Ba(a,b){return u(function*(){var d=b.m!=null?b.m:b.A?null:yield Aa(a,b);if(d){let c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function Ca(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield L(a,b,!0);yield Ba(e,b);yield P(e,b);v(e,b);return yield ca(e,d,c)})}
+function Da(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield Ca(a,b);e=yield C(e);var f=document.createElement("canvas"),g=f.getContext("2d"),h=b.I||window.devicePixelRatio||1,l=b.j||d,p=b.i||c;f.width=l*h;f.height=p*h;!b.L&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384));
+f.style.width=`${l}`;f.style.height=`${p}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function Ea(a,b={}){return u(function*(){return(yield Da(a,b)).toDataURL()})};const Fa=["gemini.google.com","corp.google.com","proxy.googlers.com"];function V(a){a=Number(a.replace(/px$/,""));return Number.isFinite(a)?a:0}function W(){return document.body.querySelectorAll('[class*="animate"]').length>0}function X(a,b){var d=document.createElement("canvas");d.width=a;d.height=b;return d.toDataURL("image/png")}const Y=X(1,1);
+function Z(a,b){return u(function*(){var d=Math.max(b?b.width:a.offsetWidth,1),c=Math.max(b?b.height:a.offsetHeight,1),e=HTMLCanvasElement.prototype.toDataURL;b&&(HTMLCanvasElement.prototype.toDataURL=function(f,g){var h;if(h=this.isConnected&&a.contains(this)){{let n=this.getBoundingClientRect();if(n.width===0||n.height===0)h=!1;else if(window.getComputedStyle(this).position==="fixed")h=n.bottom>0&&n.top<b.height&&n.right>0&&n.left<b.width;else{h=a.getBoundingClientRect();var l=n.top-h.top,p=n.left-
+h.left,x=n.right-h.left;h=n.bottom-h.top>b.scrollTop&&l<b.scrollTop+b.height&&x>b.scrollLeft&&p<b.scrollLeft+b.width}}h=!h}return h?"data:,":e.call(this,f,g)});try{let f=window.getComputedStyle(a),g=b?`${V(f.marginTop)-b.scrollTop}px`:void 0,h=b?`${V(f.marginLeft)-b.scrollLeft}px`:void 0,l=`${Math.max(a.offsetWidth,d)}px`,p,x=`${Math.max(a.offsetHeight,c+((p=b==null?void 0:b.scrollTop)!=null?p:0))}px`;return yield Ea(a,Object.assign({},{width:d,height:c,j:d,i:c},b?{style:{width:l,height:x,marginTop:g,
+marginLeft:h,marginBlockStart:g,marginInlineStart:h}}:{},{A:!0,filter:n=>{if(n.tagName==="IMG"){let U=n.getAttribute("src");if(!U||U.trim()===""||n.style.display==="none")return!1}return!0},o:Y,h:()=>Y}))}catch(f){return X(d,c)}finally{HTMLCanvasElement.prototype.toDataURL=e}})}
+function Ga(){return u(function*(){var a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ha(a){return u(function*(){var b={width:window.innerWidth||document.documentElement.clientWidth||document.body.offsetWidth,height:window.innerHeight||document.documentElement.clientHeight||document.body.offsetHeight,scrollTop:window.scrollY||document.documentElement.scrollTop||document.body.scrollTop||0,scrollLeft:window.scrollX||document.documentElement.scrollLeft||document.body.scrollLeft||0},d=document.body;if(W()){let c=yield Ga();d=c;document.body.appendChild(c)}b=yield Z(d,b);W()&&
+document.body.removeChild(d);window.parent.postMessage({type:"SEND_SCREENSHOT",image:b,topOffset:0},a.origin)})}function Ia(a){return u(function*(){var b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}window.addEventListener("message",a=>u(function*(){if(Fa.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ha(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ia(a)))}}));
+})();</script><script data-bard-client-injected="true">(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script data-bard-client-injected="true">
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script ws-interception-config="{&quot;parentOrigin&quot;:&quot;https://gemini.google.com&quot;,&quot;proxiedDomains&quot;:[]}" data-bard-client-injected="true">(function(){'use strict';var u=typeof Object.defineProperties=="function"?Object.defineProperty:function(b,d,e){if(b==Array.prototype||b==Object.prototype)return b;b[d]=e.value;return b};function v(b){b=["object"==typeof globalThis&&globalThis,b,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var d=0;d<b.length;++d){var e=b[d];if(e&&e.Math==Math)return e}throw Error("Cannot find global object");}var w=v(this);
+function y(b,d){if(d)a:{var e=w;b=b.split(".");for(var h=0;h<b.length-1;h++){var k=b[h];if(!(k in e))break a;e=e[k]}b=b[b.length-1];h=e[b];d=d(h);d!=h&&d!=null&&u(e,b,{configurable:!0,writable:!0,value:d})}}function z(b){function d(h){return b.next(h)}function e(h){return b.throw(h)}return new Promise(function(h,k){function m(n){n.done?h(n.value):Promise.resolve(n.value).then(d,e).then(m,k)}m(b.next())})}y("globalThis",function(b){return b||w});/*
+
+ Copyright The Closure Library Authors.
+ SPDX-License-Identifier: Apache-2.0
+*/
+function A(b,d){function e(){}e.prototype=d.prototype;b.i=d.prototype;b.prototype=new e;b.prototype.constructor=b;b.h=function(h,k,m){for(var n=Array(arguments.length-2),p=2;p<arguments.length;p++)n[p-2]=arguments[p];return d.prototype[k].apply(h,n)}};function B(b,d,e="*"){function h(a){if(typeof a==="string")return F.encode(a).buffer;if(a instanceof ArrayBuffer)return a.slice(0);if(ArrayBuffer.isView(a))return a.buffer.slice(a.byteOffset,a.byteOffset+a.byteLength);throw Error("Invalid data type");}function k(a){a=h(a);var f={type:"send",data:new Uint8Array(a)},g;(g=r)==null||g.postMessage(f,[a])}function m(){if(!r)throw Error("Data port not captured yet.");r.onmessage=a=>{if(a.data.type==="message"){a=new MessageEvent("message",{data:G.decode(a.data.data)});
+let f;(f=c.onmessage)==null||f.call(c,a);c.dispatchEvent(a)}}}function n(){if(!t)throw Error("Control port not captured yet.");t.onmessage=a=>{switch(a.data.type){case "open":l=1;var f=new Event("open"),g;(g=c.onopen)==null||g.call(c,f);c.dispatchEvent(f);q.forEach(H=>{k(H)});q=[];break;case "close":g=a.data;l=3;g=new CloseEvent("close",{code:g.code,reason:g.reason,wasClean:g.wasClean});(f=c.onclose)==null||f.call(c,g);c.dispatchEvent(g);break;case "error":l=3;f=new Event("error");let x;(x=c.onerror)==
+null||x.call(c,f);c.dispatchEvent(f)}}}function p(a){return z(function*(){var f=new MessageChannel;t=f.port1;var g=new MessageChannel;r=g.port1;n();m();window.parent.postMessage({type:"websocket_open",portOrdering:["control","data"],url:b,protocols:a||[],connectionId:I},e,[f.port2,g.port2])}())}var c=Reflect.construct(EventTarget,[],new.target);c.CONNECTING=0;c.OPEN=1;c.CLOSING=2;c.CLOSED=3;c.url=b;c.binaryType="arraybuffer";c.protocol="";c.extensions="";var l=0,t=null,r=null,q=[],F=new TextEncoder,
+G=new TextDecoder;c.onopen=null;c.onmessage=null;c.onclose=null;c.onerror=null;Object.defineProperty(c,"readyState",{get:()=>l,enumerable:!0,configurable:!0});Object.defineProperty(c,"bufferedAmount",{get:()=>{var a=0;q.forEach(f=>{a+=typeof f==="string"?f.length:f.byteLength});return a},enumerable:!0,configurable:!0});var I=function(){var a;return((a=globalThis.crypto)==null?0:a.randomUUID)?globalThis.crypto.randomUUID():"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g,f=>{var g=Math.random()*
+16|0;return(f==="x"?g:g&3|8).toString(16)})}();c.send=a=>{if(l===1)a instanceof Blob?a.arrayBuffer().then(f=>{k(f)}):k(a);else if(l===0)if(typeof a==="string")q.push(a);else if(a instanceof ArrayBuffer||ArrayBuffer.isView(a))q.push(h(a));else throw Error("Sending Blob is not supported before the connection is open.");else console.debug("WebSocket send called in CLOSING or CLOSED state; ignored.")};c.close=(a=1E3,f="")=>{if(l!==2&&l!==3){l=2;a={type:"close",code:a,reason:f,wasClean:a===1E3};var g;
+(g=t)==null||g.postMessage(a)}};Promise.resolve().then(()=>p(d));return c}A(B,EventTarget);var C=document.currentScript,D=C==null?void 0:C.getAttribute("ws-interception-config");if(!D)throw Error("WebSocket Interceptor: Missing ws-interception-config attribute in the script tag.");var E=JSON.parse(D);if(!E.parentOrigin||typeof E.parentOrigin!=="string")throw Error("WebSocket Interceptor: Invalid parentOrigin in ws-interception-config");
+(function(b){var d=Object.getOwnPropertyDescriptor(window,"WebSocket");if(!d||d.writable||d.configurable)d=Object.assign(function(e,h){try{let k=(new URL(e)).hostname;if(b.proxiedDomains.some(m=>k===m||k.endsWith(`.${m}`)))return new B(e,h,b.parentOrigin)}catch(k){throw window.parent.postMessage({type:"websocket_blocked",url:e,reason:"blocked_invalid_url"},b.parentOrigin),new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");}window.parent.postMessage({type:"websocket_blocked",
+url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");},{CONNECTING:0,OPEN:1,CLOSING:2,CLOSED:3}),Object.defineProperty(window,"WebSocket",{value:d,writable:!1,configurable:!1})})({proxiedDomains:E.proxiedDomains||[],parentOrigin:E.parentOrigin});}).call(this);
+</script><script data-bard-client-injected="true">((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedGenerateImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedImageTransformModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-3-flash-preview","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-3.1-flash-image","imageTransformModelName":"gemini-3-pro-image","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20","gemini-2.5-flash-preview-09-2025"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"],"deprecatedGenerateImageModelNames":["gemini-2.5-flash-image-preview","gemini-2.5-flash-image","gemini-3.1-flash-image-preview"],"deprecatedImageTransformModelNames":["gemini-3-pro-image-preview-11-2025"]})</script><script data-bard-client-injected="true">(function() {
+  const OVERLAY_SELECTOR =
+    'dialog[open], [role="dialog"], [role="alertdialog"], [role="menu"], [role="listbox"], [role="combobox"]';
+
+  function isVisibleOverlay(element) {
+    if (element.closest('[hidden], [aria-hidden="true"], [inert]')) {
+      return false;
+    }
+    if (window.getComputedStyle(element).visibility === 'hidden') {
+      return false;
+    }
+    for (let cur = element; cur; cur = cur.parentElement) {
+      if (window.getComputedStyle(cur).display === 'none') {
+        return false;
+      }
+    }
+    return true;
+  }
+
+  function hasOpenOverlay() {
+    const candidates = document.querySelectorAll(OVERLAY_SELECTOR);
+    for (let i = 0; i < candidates.length; i++) {
+      if (isVisibleOverlay(candidates[i])) {
+        return true;
+      }
+    }
+    try {
+      if (document.querySelector('[popover]:popover-open')) {
+        return true;
+      }
+    } catch (e) {
+      // Ignore engines that do not support :popover-open.
+    }
+    return false;
+  }
+
+  function isNonEmptySearchInput(target) {
+    return (
+      Boolean(target) &&
+      target.tagName === 'INPUT' &&
+      typeof target.type === 'string' &&
+      target.type.toLowerCase() === 'search' &&
+      typeof target.value === 'string' &&
+      target.value.length > 0
+    );
+  }
+
+  function shouldIgnoreEscape(event) {
+    return (
+      event.key !== 'Escape' ||
+      event.altKey ||
+      event.ctrlKey ||
+      event.metaKey ||
+      event.shiftKey ||
+      event.isComposing ||
+      event.repeat ||
+      event.keyCode === 229 ||
+      isNonEmptySearchInput(event.target)
+    );
+  }
+
+  let shouldIgnoreCaptureState = false;
+
+  window.addEventListener(
+    'keydown',
+    function(event) {
+      if (event.key === 'Escape') {
+        shouldIgnoreCaptureState =
+          hasOpenOverlay() || isNonEmptySearchInput(event.target);
+      }
+    },
+    {capture: true},
+  );
+
+  window.addEventListener('keydown', function(event) {
+    if (
+      shouldIgnoreEscape(event) ||
+      event.defaultPrevented ||
+      shouldIgnoreCaptureState
+    ) {
+      return;
+    }
+    const wasBlockedOnCapture = shouldIgnoreCaptureState;
+    queueMicrotask(function() {
+      if (event.defaultPrevented || wasBlockedOnCapture) {
+        return;
+      }
+      if (window.parent && window.parent !== window) {
+        window.parent.postMessage({'type': 'escapeKey'}, '*');
+      }
+    });
+  });
+})();</script><script data-bard-client-injected="true">(function() {
+  function normalizeSlug(str) {
+    try {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^p{L}p{N}s_-]/gu, '')
+        .replace(/s+/g, '-');
+    } catch (e) {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^a-z0-9s_-]/g, '')
+        .replace(/s+/g, '-');
+    }
+  }
+
+  function findTargetElement(hash) {
+    if (!hash || hash === '#') {
+      return null;
+    }
+    const rawId = hash.startsWith('#') ? hash.slice(1) : hash;
+    let decodedId = rawId;
+    try {
+      decodedId = decodeURIComponent(rawId);
+    } catch (e) {
+      // Ignore URI malformed errors.
+    }
+
+    // 1. Direct ID match (raw and decoded).
+    let target = document.getElementById(rawId) || document.getElementById(decodedId);
+    if (target) {
+      return target;
+    }
+
+    // 2. Name attribute match (<a name="...">).
+    try {
+      if (typeof CSS !== 'undefined' && CSS.escape) {
+        target =
+          document.querySelector('[name="' + CSS.escape(rawId) + '"]') ||
+          document.querySelector('[name="' + CSS.escape(decodedId) + '"]');
+      } else {
+        const namedElements = document.getElementsByName(rawId);
+        if (namedElements && namedElements.length > 0) {
+          return namedElements[0];
+        }
+      }
+    } catch (e) {
+      // Ignore querySelector syntax errors.
+    }
+    if (target) {
+      return target;
+    }
+
+    // 3. Match heading text by slug (for Markdown TOCs where headings lack explicit IDs).
+    const targetSlug = normalizeSlug(decodedId);
+    if (targetSlug) {
+      for (const heading of document.querySelectorAll('h1, h2, h3, h4, h5, h6')) {
+        if (normalizeSlug(heading.textContent || '') === targetSlug) {
+          return heading;
+        }
+      }
+    }
+
+    return null;
+  }
+
+  document.addEventListener('click', function(event) {
+    const target = event.target;
+    const anchor = target && typeof target.closest === 'function' ? target.closest('a') : null;
+    if (!anchor) {
+      return;
+    }
+
+    const href = anchor.getAttribute('href');
+    if (
+      !href ||
+      href.trim().toLowerCase().startsWith('javascript:') ||
+      anchor.hasAttribute('download')
+    ) {
+      return;
+    }
+
+    // Check if the link is an in-page hash / anchor link.
+    if (href.startsWith('#')) {
+      event.preventDefault();
+      const targetElement = findTargetElement(href);
+      if (targetElement) {
+        targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+      }
+      return;
+    }
+
+    // Check if the URL has the same origin/pathname but with a hash.
+    try {
+      const url = new URL(anchor.href, window.location.href);
+      if (
+        url.hash &&
+        url.origin === window.location.origin &&
+        url.pathname === window.location.pathname
+      ) {
+        event.preventDefault();
+        const targetElement = findTargetElement(url.hash);
+        if (targetElement) {
+          targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+        }
+        return;
+      }
+    } catch (e) {
+      // Fall through if URL parsing fails.
+    }
+
+    // For all external or full navigation links, prevent iframe-level navigation
+    // (which breaks in AGSA WebView or sandboxed iframes) and ensure they open
+    // safely in a new tab/window.
+    if (anchor.target !== '_blank') {
+      event.preventDefault();
+      window.open(anchor.href, '_blank', 'noopener,noreferrer');
+    }
+  }, {capture: true});
+})();</script><script data-bard-client-injected="true">(function(){'use strict';function a(){window.parent.postMessage({type:"interaction"},"*")}window.addEventListener("click",a,{capture:!0,passive:!0});window.addEventListener("touchstart",a,{capture:!0,passive:!0});window.addEventListener("keydown",a,{capture:!0,passive:!0});}).call(this);
+</script><script data-bard-client-injected="true">(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>词境工坊 · WordStory — 语境记忆与智能复习</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js" crossorigin="anonymous"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Noto+Sans+SC:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #f8fafc;
+      color: #1e293b;
+    }
+    .story-paragraph {
+      line-height: 2.15;
+      letter-spacing: 0.015em;
+    }
+    .word-token {
+      display: inline-block;
+      padding: 0 3px;
+      margin: 0 1px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .word-token:hover {
+      background-color: #e2e8f0;
+    }
+    .word-target {
+      color: #4f46e5;
+      font-weight: 600;
+      background-color: #eef2ff;
+      border-bottom: 2px solid #818cf8;
+    }
+    .word-target:hover {
+      background-color: #e0e7ff;
+    }
+    .word-starred {
+      color: #b45309 !important;
+      background-color: #fef3c7 !important;
+      border-bottom: 2px solid #f59e0b !important;
+    }
+    .custom-scrollbar::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 999px;
+    }
+    @media print {
+      body * { visibility: hidden; }
+      #printExportArea, #printExportArea * { visibility: visible; }
+      #printExportArea {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        padding: 24px;
+        background: white;
+      }
+    }
+  </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.fixed{position:fixed}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.bottom-5{bottom:1.25rem}.left-1\/2{left:50%}.top-0{top:0px}.z-30{z-index:30}.z-40{z-index:40}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.my-auto{margin-top:auto;margin-bottom:auto}.mb-1{margin-bottom:0.25rem}.mb-2{margin-bottom:0.5rem}.mt-0\.5{margin-top:0.125rem}.mt-1{margin-top:0.25rem}.mt-1\.5{margin-top:0.375rem}.mt-3{margin-top:0.75rem}.mb-2\.5{margin-bottom:0.625rem}.mb-4{margin-bottom:1rem}.mb-5{margin-bottom:1.25rem}.mt-2{margin-top:0.5rem}.mt-6{margin-top:1.5rem}.block{display:block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-7{height:1.75rem}.h-9{height:2.25rem}.h-full{height:100%}.h-2{height:0.5rem}.max-h-\[340px\]{max-height:340px}.max-h-\[88vh\]{max-height:88vh}.min-h-\[230px\]{min-height:230px}.min-h-screen{min-height:100vh}.w-36{width:9rem}.w-7{width:1.75rem}.w-80{width:20rem}.w-9{width:2.25rem}.w-full{width:100%}.min-w-\[150px\]{min-width:150px}.max-w-2xl{max-width:42rem}.max-w-3xl{max-width:48rem}.max-w-6xl{max-width:72rem}.max-w-\[180px\]{max-width:180px}.max-w-full{max-width:100%}.max-w-lg{max-width:32rem}.max-w-md{max-width:28rem}.max-w-xl{max-width:36rem}.max-w-\[140px\]{max-width:140px}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.-translate-x-1\/2{--tw-translate-x:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.select-text{-webkit-user-select:text;user-select:text}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-1{gap:0.25rem}.gap-4{gap:1rem}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-2\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.625rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.divide-y > :not([hidden]) ~ :not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px * calc(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px * var(--tw-divide-y-reverse))}.divide-slate-100 > :not([hidden]) ~ :not([hidden]){--tw-divide-opacity:1;border-color:rgb(241 245 249 / var(--tw-divide-opacity, 1))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-md{border-radius:0.375rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-l{border-left-width:1px}.border-t{border-top-width:1px}.border-dashed{border-style:dashed}.border-amber-100{--tw-border-opacity:1;border-color:rgb(254 243 199 / var(--tw-border-opacity, 1))}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138 / var(--tw-border-opacity, 1))}.border-blue-200{--tw-border-opacity:1;border-color:rgb(191 219 254 / var(--tw-border-opacity, 1))}.border-emerald-200{--tw-border-opacity:1;border-color:rgb(167 243 208 / var(--tw-border-opacity, 1))}.border-indigo-200{--tw-border-opacity:1;border-color:rgb(199 210 254 / var(--tw-border-opacity, 1))}.border-indigo-600{--tw-border-opacity:1;border-color:rgb(79 70 229 / var(--tw-border-opacity, 1))}.border-rose-200{--tw-border-opacity:1;border-color:rgb(254 205 211 / var(--tw-border-opacity, 1))}.border-sky-200{--tw-border-opacity:1;border-color:rgb(186 230 253 / var(--tw-border-opacity, 1))}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249 / var(--tw-border-opacity, 1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.border-violet-100{--tw-border-opacity:1;border-color:rgb(237 233 254 / var(--tw-border-opacity, 1))}.border-indigo-100{--tw-border-opacity:1;border-color:rgb(224 231 255 / var(--tw-border-opacity, 1))}.border-purple-100{--tw-border-opacity:1;border-color:rgb(243 232 255 / var(--tw-border-opacity, 1))}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235 / var(--tw-bg-opacity, 1))}.bg-amber-50\/60{background-color:rgb(255 251 235 / 0.6)}.bg-amber-500{--tw-bg-opacity:1;background-color:rgb(245 158 11 / var(--tw-bg-opacity, 1))}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245 / var(--tw-bg-opacity, 1))}.bg-emerald-50\/70{background-color:rgb(236 253 245 / 0.7)}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.bg-indigo-50{--tw-bg-opacity:1;background-color:rgb(238 242 255 / var(--tw-bg-opacity, 1))}.bg-indigo-50\/40{background-color:rgb(238 242 255 / 0.4)}.bg-indigo-600{--tw-bg-opacity:1;background-color:rgb(79 70 229 / var(--tw-bg-opacity, 1))}.bg-rose-50{--tw-bg-opacity:1;background-color:rgb(255 241 242 / var(--tw-bg-opacity, 1))}.bg-rose-600{--tw-bg-opacity:1;background-color:rgb(225 29 72 / var(--tw-bg-opacity, 1))}.bg-sky-50{--tw-bg-opacity:1;background-color:rgb(240 249 255 / var(--tw-bg-opacity, 1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.bg-slate-900\/40{background-color:rgb(15 23 42 / 0.4)}.bg-slate-900\/50{background-color:rgb(15 23 42 / 0.5)}.bg-slate-900\/60{background-color:rgb(15 23 42 / 0.6)}.bg-violet-50{--tw-bg-opacity:1;background-color:rgb(245 243 255 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/95{background-color:rgb(255 255 255 / 0.95)}.bg-indigo-100{--tw-bg-opacity:1;background-color:rgb(224 231 255 / var(--tw-bg-opacity, 1))}.bg-indigo-50\/70{background-color:rgb(238 242 255 / 0.7)}.bg-purple-50{--tw-bg-opacity:1;background-color:rgb(250 245 255 / var(--tw-bg-opacity, 1))}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-emerald-50{--tw-gradient-from:#ecfdf5 var(--tw-gradient-from-position);--tw-gradient-to:rgb(236 253 245 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.to-teal-50{--tw-gradient-to:#f0fdfa var(--tw-gradient-to-position)}.p-1{padding:0.25rem}.p-2{padding:0.5rem}.p-2\.5{padding:0.625rem}.p-3{padding:0.75rem}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.px-1\.5{padding-left:0.375rem;padding-right:0.375rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.pb-1{padding-bottom:0.25rem}.pb-3{padding-bottom:0.75rem}.pr-1{padding-right:0.25rem}.pt-1{padding-top:0.25rem}.pt-2{padding-top:0.5rem}.pt-3{padding-top:0.75rem}.pb-4{padding-bottom:1rem}.pt-5{padding-top:1.25rem}.text-center{text-align:center}.font-mono{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.text-\[10px\]{font-size:10px}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-none{line-height:1}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.tracking-wider{letter-spacing:0.05em}.text-amber-800{--tw-text-opacity:1;color:rgb(146 64 14 / var(--tw-text-opacity, 1))}.text-blue-700{--tw-text-opacity:1;color:rgb(29 78 216 / var(--tw-text-opacity, 1))}.text-emerald-600{--tw-text-opacity:1;color:rgb(5 150 105 / var(--tw-text-opacity, 1))}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87 / var(--tw-text-opacity, 1))}.text-emerald-800{--tw-text-opacity:1;color:rgb(6 95 70 / var(--tw-text-opacity, 1))}.text-indigo-600{--tw-text-opacity:1;color:rgb(79 70 229 / var(--tw-text-opacity, 1))}.text-indigo-700{--tw-text-opacity:1;color:rgb(67 56 202 / var(--tw-text-opacity, 1))}.text-indigo-800{--tw-text-opacity:1;color:rgb(55 48 163 / var(--tw-text-opacity, 1))}.text-rose-600{--tw-text-opacity:1;color:rgb(225 29 72 / var(--tw-text-opacity, 1))}.text-rose-700{--tw-text-opacity:1;color:rgb(190 18 60 / var(--tw-text-opacity, 1))}.text-sky-700{--tw-text-opacity:1;color:rgb(3 105 161 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.text-violet-700{--tw-text-opacity:1;color:rgb(109 40 217 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-amber-600{--tw-text-opacity:1;color:rgb(217 119 6 / var(--tw-text-opacity, 1))}.text-purple-700{--tw-text-opacity:1;color:rgb(126 34 206 / var(--tw-text-opacity, 1))}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.backdrop-blur{--tw-backdrop-blur:blur(8px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.hover\:border-indigo-400:hover{--tw-border-opacity:1;border-color:rgb(129 140 248 / var(--tw-border-opacity, 1))}.hover\:bg-amber-100:hover{--tw-bg-opacity:1;background-color:rgb(254 243 199 / var(--tw-bg-opacity, 1))}.hover\:bg-amber-600:hover{--tw-bg-opacity:1;background-color:rgb(217 119 6 / var(--tw-bg-opacity, 1))}.hover\:bg-blue-50:hover{--tw-bg-opacity:1;background-color:rgb(239 246 255 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-100:hover{--tw-bg-opacity:1;background-color:rgb(209 250 229 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-700:hover{--tw-bg-opacity:1;background-color:rgb(4 120 87 / var(--tw-bg-opacity, 1))}.hover\:bg-indigo-100:hover{--tw-bg-opacity:1;background-color:rgb(224 231 255 / var(--tw-bg-opacity, 1))}.hover\:bg-indigo-700:hover{--tw-bg-opacity:1;background-color:rgb(67 56 202 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-100:hover{--tw-bg-opacity:1;background-color:rgb(255 228 230 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-50:hover{--tw-bg-opacity:1;background-color:rgb(255 241 242 / var(--tw-bg-opacity, 1))}.hover\:bg-sky-100:hover{--tw-bg-opacity:1;background-color:rgb(224 242 254 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-200:hover{--tw-bg-opacity:1;background-color:rgb(226 232 240 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-50:hover{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-900:hover{--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.hover\:text-indigo-800:hover{--tw-text-opacity:1;color:rgb(55 48 163 / var(--tw-text-opacity, 1))}.hover\:text-slate-600:hover{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.hover\:text-rose-600:hover{--tw-text-opacity:1;color:rgb(225 29 72 / var(--tw-text-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-indigo-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(99 102 241 / var(--tw-ring-opacity, 1))}.disabled\:bg-slate-300:disabled{--tw-bg-opacity:1;background-color:rgb(203 213 225 / var(--tw-bg-opacity, 1))}@media (min-width: 640px){.sm\:block{display:block}.sm\:inline{display:inline}.sm\:w-44{width:11rem}.sm\:w-96{width:24rem}.sm\:max-w-\[230px\]{max-width:230px}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.sm\:p-5{padding:1.25rem}.sm\:p-8{padding:2rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:text-\[17px\]{font-size:17px}}@media (min-width: 768px){.md\:inline{display:inline}.md\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}}@media (min-width: 1024px){.lg\:grid-cols-5{grid-template-columns:repeat(5, minmax(0, 1fr))}}</style></head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- 顶部导航栏 -->
+  <header class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-slate-200 shadow-xs">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+      <!-- 品牌标识 -->
+      <div class="flex items-center gap-2.5">
+        <div class="w-9 h-9 rounded-xl bg-indigo-600 text-white flex items-center justify-center font-bold text-lg shadow-sm">
+          词
+        </div>
+        <div>
+          <h1 class="text-base sm:text-lg font-bold text-slate-900 leading-tight">词境工坊 · WordStory</h1>
+          <p class="text-xs text-slate-500 hidden sm:block">导入词库 · 语境故事 · 音节拆分 · 记忆计划</p>
+        </div>
+      </div>
+
+      <!-- 词库选择与功能操作栏 -->
+      <div class="flex flex-wrap items-center gap-2">
+        <select id="groupSelect" onchange="handleGroupChange(this.value)" class="px-3 py-2 text-sm bg-slate-50 border border-slate-200 rounded-xl font-medium text-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500 max-w-[180px] sm:max-w-[230px] truncate" __gcruniqueid="1"><option value="示例词库 · 核心高频" selected="">示例词库 · 核心高频 (19词)</option></select>
+
+        <button onclick="openModal('importModal')" class="px-3 py-2 text-sm font-medium bg-white hover:bg-slate-50 text-slate-700 border border-slate-200 rounded-xl transition flex items-center gap-1.5 shadow-2xs">
+          <span>📥</span><span>导入词库</span>
+        </button>
+
+        <button onclick="openWordManagerModal()" class="px-3 py-2 text-sm font-medium bg-white hover:bg-slate-50 text-slate-700 border border-slate-200 rounded-xl transition flex items-center gap-1.5 shadow-2xs">
+          <span>🗂️</span><span class="hidden sm:inline">管理词库</span>
+        </button>
+
+        <button onclick="openStudyPlanModal()" class="px-3 py-2 text-sm font-medium bg-emerald-50 hover:bg-emerald-100 text-emerald-700 border border-emerald-200 rounded-xl transition flex items-center gap-1.5 shadow-2xs">
+          <span>📅</span><span>记忆计划</span>
+        </button>
+
+        <button onclick="openGeneratorModal()" class="px-3.5 py-2 text-sm font-semibold bg-indigo-600 hover:bg-indigo-700 text-white rounded-xl transition flex items-center gap-1.5 shadow-sm">
+          <span>✨</span><span>生成故事</span>
+        </button>
+
+        <button onclick="openVocabDrawer()" class="relative px-3 py-2 text-sm font-medium bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-200 rounded-xl transition flex items-center gap-1.5">
+          <span>⭐</span><span class="hidden sm:inline">生词本</span>
+          <span id="starredCountBadge" class="px-1.5 py-0.5 text-xs font-bold bg-amber-500 text-white rounded-full">0</span>
+        </button>
+
+        <button onclick="downloadStandaloneOfflineApp()" title="保存网页到本地平板/电脑，含当前词库与故事" class="px-3 py-2 text-sm font-medium bg-slate-800 hover:bg-slate-900 text-white rounded-xl transition flex items-center gap-1.5 shadow-2xs">
+          <span>💾</span><span class="hidden md:inline">保存网页</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 主内容区 -->
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 space-y-5">
+    
+    <!-- 词库概览卡片 -->
+    <section id="groupSummaryCard" class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-2xs">
+        <div class="flex flex-wrap items-center justify-between gap-4">
+          <div class="space-y-1">
+            <div class="flex items-center gap-2">
+              <span class="px-2.5 py-0.5 text-xs font-bold bg-indigo-100 text-indigo-700 rounded-lg">当前词库</span>
+              <h2 class="text-base sm:text-lg font-bold text-slate-900">示例词库 · 核心高频</h2>
+            </div>
+            <p class="text-xs text-slate-500">
+              共 <strong class="text-slate-800">19</strong> 词 · 已编入故事 <strong class="text-indigo-600">19</strong> 词 · 剩余未生成 <strong class="text-amber-600">0</strong> 词
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2">
+            <button onclick="openStudyPlanModal()" class="px-3 py-1.5 text-xs font-semibold bg-emerald-50 hover:bg-emerald-100 text-emerald-700 border border-emerald-200 rounded-xl transition">
+              📅 制定背诵计划
+            </button>
+            <button onclick="openGeneratorModal('batch_all')" class="px-3.5 py-1.5 text-xs font-semibold bg-indigo-50 hover:bg-indigo-100 text-indigo-700 border border-indigo-200 rounded-xl transition">
+              📚 整组拆分多篇生成
+            </button>
+          </div>
+        </div>
+
+        <div class="mt-3">
+          <div class="flex justify-between text-[11px] text-slate-500 mb-1">
+            <span>词库故事覆盖进度</span>
+            <span class="font-semibold text-indigo-600">100%</span>
+          </div>
+          <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
+            <div class="h-full bg-indigo-600 rounded-full transition-all duration-300" style="width: 100%"></div>
+          </div>
+        </div>
+      </section>
+
+    <!-- 每日记忆计划快捷条 -->
+    <section id="studyPlanQuickBanner" class="hidden bg-gradient-to-r from-emerald-50 to-teal-50 rounded-2xl border border-emerald-200 p-4 shadow-2xs">
+      <!-- 动态渲染 -->
+    </section>
+
+    <!-- 故事切换标签栏与导出栏 -->
+    <div class="flex flex-wrap items-center justify-between gap-3">
+      <div id="storyTabsContainer" class="flex items-center gap-2 overflow-x-auto pb-1 custom-scrollbar max-w-full">
+          <button onclick="selectStory('demo_story_1')" class="shrink-0 px-3.5 py-2 rounded-xl text-xs font-semibold border transition flex items-center gap-1.5 bg-indigo-600 text-white border-indigo-600 shadow-xs">
+            <span>篇 1</span>
+            <span class="max-w-[140px] truncate">小狐狸阿宝魔法求学记</span>
+          </button>
+        </div>
+
+      <div id="storyExportActions" class="flex flex-wrap items-center gap-2">
+        <button onclick="exportCurrentStory('word')" class="px-3 py-1.5 text-xs font-medium bg-white hover:bg-blue-50 text-blue-700 border border-blue-200 rounded-xl transition">
+          📄 导出 Word (.doc)
+        </button>
+        <button onclick="exportCurrentStory('pdf')" class="px-3 py-1.5 text-xs font-medium bg-white hover:bg-rose-50 text-rose-700 border border-rose-200 rounded-xl transition">
+          🖨️ 导出 PDF / 打印
+        </button>
+        <button onclick="exportCurrentStory('txt')" class="px-3 py-1.5 text-xs font-medium bg-white hover:bg-slate-50 text-slate-700 border border-slate-200 rounded-xl transition">
+          📝 导出 TXT
+        </button>
+      </div>
+    </div>
+
+    <!-- 故事阅读主体卡片 -->
+    <article id="storyReaderCard" class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-8 shadow-2xs">
+        <div class="flex flex-wrap items-start justify-between gap-3 pb-4 mb-5 border-b border-slate-100">
+          <div>
+            <div class="flex items-center gap-2 flex-wrap">
+              <span class="px-2.5 py-0.5 text-xs font-semibold bg-purple-50 text-purple-700 rounded-lg border border-purple-100">
+                故事类 · 奇幻童话
+              </span>
+              <span class="text-xs text-slate-400">包含 19 个词库单词</span>
+            </div>
+            <h2 class="text-xl sm:text-2xl font-bold text-slate-900 mt-2">故事一 · 小狐狸阿宝魔法求学记</h2>
+          </div>
+
+          <div class="flex items-center gap-2">
+            <button onclick="openGeneratorModal('single')" class="px-3 py-1.5 text-xs font-semibold bg-indigo-50 hover:bg-indigo-100 text-indigo-700 rounded-xl transition">
+              + 续写下一篇
+            </button>
+            <button onclick="deleteCurrentStory()" class="px-2.5 py-1.5 text-xs text-slate-400 hover:text-rose-600 rounded-xl transition" title="删除当前文章">
+              🗑️
+            </button>
+          </div>
+        </div>
+
+        <div class="select-text">
+          <p class="story-paragraph text-base sm:text-[17px] text-slate-800 mb-4">小狐狸阿宝决定 <span class="word-token word-target" onclick="handleWordClick(event, 'abandon')">abandon</span> <span class="word-token" onclick="handleWordClick(event, 'bad')">bad</span> <span class="word-token" onclick="handleWordClick(event, 'habits')">habits</span>，跟着候鸟飞去 <span class="word-token word-target" onclick="handleWordClick(event, 'abroad')">abroad</span> 求学。他努力 <span class="word-token word-target" onclick="handleWordClick(event, 'absorb')">absorb</span> <span class="word-token word-target" onclick="handleWordClick(event, 'academic')">academic</span> 魔法，每天 <span class="word-token word-target" onclick="handleWordClick(event, 'accumulate')">accumulate</span> 星星能量，终于 <span class="word-token word-target" onclick="handleWordClick(event, 'achieve')">achieve</span> 了愿望。他的 <span class="word-token word-target" onclick="handleWordClick(event, 'ambition')">ambition</span> 是成为森林里最棒的魔法师：遇到难题就冷静 <span class="word-token word-target" onclick="handleWordClick(event, 'analyze')">analyze</span>，换个 <span class="word-token word-target" onclick="handleWordClick(event, 'angle')">angle</span> 去 <span class="word-token word-target" onclick="handleWordClick(event, 'approach')">approach</span> 答案；当 <span class="word-token word-target" onclick="handleWordClick(event, 'anxiety')">anxiety</span> 袭来时就 <span class="word-token word-target" onclick="handleWordClick(event, 'adjust')">adjust</span> 呼吸，保证 <span class="word-token word-target" onclick="handleWordClick(event, 'adequate')">adequate</span> 睡眠，因为坏情绪会 <span class="word-token word-target" onclick="handleWordClick(event, 'affect')">affect</span> 法力。每当困难 <span class="word-token word-target" onclick="handleWordClick(event, 'arise')">arise</span> 时，老树精导师总会 <span class="word-token word-target" onclick="handleWordClick(event, 'appreciate')">appreciate</span> 他的坚持。年底学院 <span class="word-token word-target" onclick="handleWordClick(event, 'assess')">assess</span> 了他的进步，连猫头鹰教授也 <span class="word-token word-target" onclick="handleWordClick(event, 'admire')">admire</span> 这份自律。最终阿宝成功 <span class="word-token word-target" onclick="handleWordClick(event, 'adopt')">adopt</span> 了新的高阶咒语！</p>
+        </div>
+
+        
+          <div class="mt-6 pt-5 border-t border-slate-100">
+            <h4 class="text-xs font-bold text-indigo-700 uppercase tracking-wider mb-2.5">💡 本文融入的记忆短语与核心搭配（点击短语中的单词可查中文释义）</h4>
+            <div class="flex flex-wrap gap-2">
+              
+                  <span class="px-3 py-1.5 rounded-xl bg-indigo-50/70 border border-indigo-100 text-xs text-slate-700 font-medium">
+                    <span class="word-token font-semibold text-indigo-700" onclick="handleWordClick(event, 'abandon')">abandon</span> <span class="word-token font-semibold text-indigo-700" onclick="handleWordClick(event, 'bad')">bad</span> <span class="word-token font-semibold text-indigo-700" onclick="handleWordClick(event, 'habits')">habits</span>
+                  </span>
+                
+                  <span class="px-3 py-1.5 rounded-xl bg-indigo-50/70 border border-indigo-100 text-xs text-slate-700 font-medium">
+                    <span class="word-token font-semibold text-indigo-700" onclick="handleWordClick(event, 'from')">from</span> a <span class="word-token font-semibold text-indigo-700" onclick="handleWordClick(event, 'new')">new</span> <span class="word-token font-semibold text-indigo-700" onclick="handleWordClick(event, 'angle')">angle</span>
+                  </span>
+                
+                  <span class="px-3 py-1.5 rounded-xl bg-indigo-50/70 border border-indigo-100 text-xs text-slate-700 font-medium">
+                    <span class="word-token font-semibold text-indigo-700" onclick="handleWordClick(event, 'adequate')">adequate</span> <span class="word-token font-semibold text-indigo-700" onclick="handleWordClick(event, 'sleep')">sleep</span>
+                  </span>
+                
+                  <span class="px-3 py-1.5 rounded-xl bg-indigo-50/70 border border-indigo-100 text-xs text-slate-700 font-medium">
+                    <span class="word-token font-semibold text-indigo-700" onclick="handleWordClick(event, 'assess')">assess</span> <span class="word-token font-semibold text-indigo-700" onclick="handleWordClick(event, 'progress')">progress</span>
+                  </span>
+                
+            </div>
+          </div>
+        
+      </article>
+
+    <!-- 当前词库全部单词速览与筛选区 -->
+    <section class="bg-white rounded-2xl border border-slate-200 p-5 shadow-2xs space-y-4">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h3 class="text-base font-bold text-slate-800">本组词汇总览（点击任意单词查义、音节拆分与标星）</h3>
+          <p class="text-xs text-slate-500 mt-0.5">支持按覆盖状态筛选，随时查看哪些词已编入故事、哪些词尚未覆盖</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <input id="browserSearchInput" type="text" oninput="renderGroupWordBrowser()" placeholder="搜索英文或中文..." class="px-3 py-1.5 text-xs bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-indigo-500 w-36 sm:w-44" __gcruniqueid="2">
+          <select id="browserFilterSelect" onchange="renderGroupWordBrowser()" class="px-3 py-1.5 text-xs bg-slate-50 border border-slate-200 rounded-xl text-slate-700" __gcruniqueid="3">
+            <option value="ALL">全部单词</option>
+            <option value="UNCOVERED">未编入故事</option>
+            <option value="COVERED">已编入故事</option>
+            <option value="STARRED">已星标生词</option>
+          </select>
+        </div>
+      </div>
+      <div id="groupWordBrowserGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-2.5 max-h-[340px] overflow-y-auto pr-1 custom-scrollbar">
+          <div onclick="handleWordClick(event, 'abandon')" class="p-2.5 rounded-xl border cursor-pointer transition hover:shadow-xs bg-indigo-50/40 border-indigo-100">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-sm font-bold text-slate-800 truncate">abandon</span>
+              <span class="text-[10px] shrink-0">✅</span>
+            </div>
+            <p class="text-[11px] text-slate-500 truncate mt-0.5">v. 放弃，抛弃</p>
+          </div>
+        
+          <div onclick="handleWordClick(event, 'abroad')" class="p-2.5 rounded-xl border cursor-pointer transition hover:shadow-xs bg-indigo-50/40 border-indigo-100">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-sm font-bold text-slate-800 truncate">abroad</span>
+              <span class="text-[10px] shrink-0">✅</span>
+            </div>
+            <p class="text-[11px] text-slate-500 truncate mt-0.5">adv. 在国外，到国外</p>
+          </div>
+        
+          <div onclick="handleWordClick(event, 'absorb')" class="p-2.5 rounded-xl border cursor-pointer transition hover:shadow-xs bg-indigo-50/40 border-indigo-100">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-sm font-bold text-slate-800 truncate">absorb</span>
+              <span class="text-[10px] shrink-0">✅</span>
+            </div>
+            <p class="text-[11px] text-slate-500 truncate mt-0.5">v. 吸收，理解</p>
+          </div>
+        
+          <div onclick="handleWordClick(event, 'academic')" class="p-2.5 rounded-xl border cursor-pointer transition hover:shadow-xs bg-indigo-50/40 border-indigo-100">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-sm font-bold text-slate-800 truncate">academic</span>
+              <span class="text-[10px] shrink-0">✅</span>
+            </div>
+            <p class="text-[11px] text-slate-500 truncate mt-0.5">adj. 学术的，学院的</p>
+          </div>
+        
+          <div onclick="handleWordClick(event, 'accumulate')" class="p-2.5 rounded-xl border cursor-pointer transition hover:shadow-xs bg-indigo-50/40 border-indigo-100">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-sm font-bold text-slate-800 truncate">accumulate</span>
+              <span class="text-[10px] shrink-0">✅</span>
+            </div>
+            <p class="text-[11px] text-slate-500 truncate mt-0.5">v. 积累，积聚</p>
+          </div>
+        
+          <div onclick="handleWordClick(event, 'achieve')" class="p-2.5 rounded-xl border cursor-pointer transition hover:shadow-xs bg-indigo-50/40 border-indigo-100">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-sm font-bold text-slate-800 truncate">achieve</span>
+              <span class="text-[10px] shrink-0">✅</span>
+            </div>
+            <p class="text-[11px] text-slate-500 truncate mt-0.5">v. 实现，达到</p>
+          </div>
+        
+          <div onclick="handleWordClick(event, 'ambition')" class="p-2.5 rounded-xl border cursor-pointer transition hover:shadow-xs bg-indigo-50/40 border-indigo-100">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-sm font-bold text-slate-800 truncate">ambition</span>
+              <span class="text-[10px] shrink-0">✅</span>
+            </div>
+            <p class="text-[11px] text-slate-500 truncate mt-0.5">n. 雄心，抱负</p>
+          </div>
+        
+          <div onclick="handleWordClick(event, 'analyze')" class="p-2.5 rounded-xl border cursor-pointer transition hover:shadow-xs bg-indigo-50/40 border-indigo-100">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-sm font-bold text-slate-800 truncate">analyze</span>
+              <span class="text-[10px] shrink-0">✅</span>
+            </div>
+            <p class="text-[11px] text-slate-500 truncate mt-0.5">v. 分析，解析</p>
+          </div>
+        
+          <div onclick="handleWordClick(event, 'angle')" class="p-2.5 rounded-xl border cursor-pointer transition hover:shadow-xs bg-indigo-50/40 border-indigo-100">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-sm font-bold text-slate-800 truncate">angle</span>
+              <span class="text-[10px] shrink-0">✅</span>
+            </div>
+            <p class="text-[11px] text-slate-500 truncate mt-0.5">n. 角度，视角</p>
+          </div>
+        
+          <div onclick="handleWordClick(event, 'approach')" class="p-2.5 rounded-xl border cursor-pointer transition hover:shadow-xs bg-indigo-50/40 border-indigo-100">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-sm font-bold text-slate-800 truncate">approach</span>
+              <span class="text-[10px] shrink-0">✅</span>
+            </div>
+            <p class="text-[11px] text-slate-500 truncate mt-0.5">v. 靠近，处理 n. 方法</p>
+          </div>
+        
+          <div onclick="handleWordClick(event, 'anxiety')" class="p-2.5 rounded-xl border cursor-pointer transition hover:shadow-xs bg-indigo-50/40 border-indigo-100">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-sm font-bold text-slate-800 truncate">anxiety</span>
+              <span class="text-[10px] shrink-0">✅</span>
+            </div>
+            <p class="text-[11px] text-slate-500 truncate mt-0.5">n. 焦虑，忧虑</p>
+          </div>
+        
+          <div onclick="handleWordClick(event, 'adjust')" class="p-2.5 rounded-xl border cursor-pointer transition hover:shadow-xs bg-indigo-50/40 border-indigo-100">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-sm font-bold text-slate-800 truncate">adjust</span>
+              <span class="text-[10px] shrink-0">✅</span>
+            </div>
+            <p class="text-[11px] text-slate-500 truncate mt-0.5">v. 调整，适应</p>
+          </div>
+        
+          <div onclick="handleWordClick(event, 'adequate')" class="p-2.5 rounded-xl border cursor-pointer transition hover:shadow-xs bg-indigo-50/40 border-indigo-100">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-sm font-bold text-slate-800 truncate">adequate</span>
+              <span class="text-[10px] shrink-0">✅</span>
+            </div>
+            <p class="text-[11px] text-slate-500 truncate mt-0.5">adj. 充足的，足够的</p>
+          </div>
+        
+          <div onclick="handleWordClick(event, 'affect')" class="p-2.5 rounded-xl border cursor-pointer transition hover:shadow-xs bg-indigo-50/40 border-indigo-100">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-sm font-bold text-slate-800 truncate">affect</span>
+              <span class="text-[10px] shrink-0">✅</span>
+            </div>
+            <p class="text-[11px] text-slate-500 truncate mt-0.5">v. 影响，打动</p>
+          </div>
+        
+          <div onclick="handleWordClick(event, 'arise')" class="p-2.5 rounded-xl border cursor-pointer transition hover:shadow-xs bg-indigo-50/40 border-indigo-100">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-sm font-bold text-slate-800 truncate">arise</span>
+              <span class="text-[10px] shrink-0">✅</span>
+            </div>
+            <p class="text-[11px] text-slate-500 truncate mt-0.5">v. 出现，产生</p>
+          </div>
+        
+          <div onclick="handleWordClick(event, 'appreciate')" class="p-2.5 rounded-xl border cursor-pointer transition hover:shadow-xs bg-indigo-50/40 border-indigo-100">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-sm font-bold text-slate-800 truncate">appreciate</span>
+              <span class="text-[10px] shrink-0">✅</span>
+            </div>
+            <p class="text-[11px] text-slate-500 truncate mt-0.5">v. 欣赏，感激</p>
+          </div>
+        
+          <div onclick="handleWordClick(event, 'assess')" class="p-2.5 rounded-xl border cursor-pointer transition hover:shadow-xs bg-indigo-50/40 border-indigo-100">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-sm font-bold text-slate-800 truncate">assess</span>
+              <span class="text-[10px] shrink-0">✅</span>
+            </div>
+            <p class="text-[11px] text-slate-500 truncate mt-0.5">v. 评估，评定</p>
+          </div>
+        
+          <div onclick="handleWordClick(event, 'admire')" class="p-2.5 rounded-xl border cursor-pointer transition hover:shadow-xs bg-indigo-50/40 border-indigo-100">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-sm font-bold text-slate-800 truncate">admire</span>
+              <span class="text-[10px] shrink-0">✅</span>
+            </div>
+            <p class="text-[11px] text-slate-500 truncate mt-0.5">v. 钦佩，赞美</p>
+          </div>
+        
+          <div onclick="handleWordClick(event, 'adopt')" class="p-2.5 rounded-xl border cursor-pointer transition hover:shadow-xs bg-indigo-50/40 border-indigo-100">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-sm font-bold text-slate-800 truncate">adopt</span>
+              <span class="text-[10px] shrink-0">✅</span>
+            </div>
+            <p class="text-[11px] text-slate-500 truncate mt-0.5">v. 采用，收养</p>
+          </div>
+        </div>
+    </section>
+
+  </main>
+
+  <!-- 隐藏的打印区域（用于导出PDF） -->
+  <div id="printExportArea" class="hidden"></div>
+
+  <!-- ===================================================================== -->
+  <!-- 单词释义与音节拆分浮动卡片 (#wordPopover) -->
+  <!-- ===================================================================== -->
+  <div id="wordPopover" class="fixed z-50 hidden w-80 sm:w-96 bg-white rounded-2xl shadow-xl border border-slate-200 p-4 transition-all">
+    <div class="flex items-start justify-between gap-2">
+      <div>
+        <div class="flex items-center gap-2 flex-wrap">
+          <h4 id="popWordTitle" class="text-xl font-bold text-slate-900">abandon</h4>
+          <button onclick="speakCurrentPopWord()" title="美式发音" class="w-7 h-7 rounded-full bg-indigo-50 hover:bg-indigo-100 text-indigo-600 flex items-center justify-center text-sm transition">
+            🔊
+          </button>
+          <button id="popStarBtn" onclick="toggleStarCurrentPopWord()" class="px-2.5 py-1 rounded-full text-xs font-semibold border transition">
+            ☆ 标记生词
+          </button>
+        </div>
+        <!-- 音节拆分与音标展示 -->
+        <div class="mt-1.5 flex flex-wrap items-center gap-2 text-xs">
+          <span class="px-2 py-0.5 rounded-md bg-violet-50 text-violet-700 font-semibold border border-violet-100">
+            音节：<span id="popSyllables">a·ban·don</span>
+          </span>
+          <span id="popPhonetic" class="text-slate-500 font-mono"></span>
+        </div>
+      </div>
+      <button onclick="closeWordPopover()" class="text-slate-400 hover:text-slate-600 text-lg leading-none p-1">✕</button>
+    </div>
+
+    <div class="mt-3 pt-3 border-t border-slate-100 space-y-2.5">
+      <div>
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-semibold text-slate-400">中文释义</span>
+          <button onclick="fetchOnlineMeaningForPopWord()" id="popDictLookupBtn" class="text-xs text-indigo-600 hover:text-indigo-800 font-medium">
+            🌐 网络词典查义
+          </button>
+        </div>
+        <p id="popMeaning" class="text-sm font-medium text-slate-800 mt-1 leading-relaxed">v. 放弃，抛弃</p>
+      </div>
+
+      <div id="popPhraseBox" class="bg-slate-50 rounded-xl p-2.5 border border-slate-100">
+        <span class="text-[11px] font-semibold text-indigo-600 block">💡 记忆短语 / 搭配</span>
+        <p id="popPhraseText" class="text-xs text-slate-700 mt-0.5 font-medium"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 1. 导入词库弹窗 (#importModal) -->
+  <!-- ===================================================================== -->
+  <div id="importModal" class="fixed inset-0 z-40 hidden bg-slate-900/50 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-lg w-full p-6 shadow-2xl border border-slate-200 space-y-4">
+      <div class="flex items-center justify-between">
+        <h3 class="text-lg font-bold text-slate-900">📥 导入单词库</h3>
+        <button onclick="closeModal('importModal')" class="text-slate-400 hover:text-slate-600 text-xl">✕</button>
+      </div>
+
+      <p class="text-xs text-slate-500 leading-relaxed">
+        支持上传 <strong>.zip 压缩包</strong>（自动按内部文件名建立词库分组）、<strong>.csv 表格</strong> 或 <strong>.txt 文本</strong>。导入后系统将自动优先使用您导入的词库生成故事与记忆计划。
+      </p>
+
+      <div id="dropZone" onclick="document.getElementById('fileInput').click()" class="border-2 border-dashed border-indigo-200 hover:border-indigo-400 bg-indigo-50/40 rounded-2xl p-8 text-center cursor-pointer transition">
+        <div class="text-3xl mb-2">📦</div>
+        <p class="text-sm font-semibold text-indigo-700">点击选择文件，或将 ZIP / CSV / TXT 拖拽到此处</p>
+        <p class="text-xs text-slate-500 mt-1">支持 UTF-8 与 GBK 编码，自动识别英文单词、音标与中文释义</p>
+        <input id="fileInput" type="file" accept=".zip,.csv,.txt" multiple="" class="hidden" onchange="handleFilesUpload(this.files)">
+      </div>
+
+      <div class="border-t border-slate-100 pt-3 space-y-2">
+        <label class="text-xs font-semibold text-slate-700 block">或者直接粘贴单词列表（每行一个，如：enforce 强制执行）：</label>
+        <div class="flex gap-2">
+          <input id="pasteGroupName" type="text" placeholder="新词库名称（如：考研核心50词）" class="flex-1 px-3 py-2 text-xs bg-slate-50 border border-slate-200 rounded-xl" __gcruniqueid="4">
+        </div>
+        <textarea id="pasteWordsInput" rows="3" placeholder="abandon 放弃
+absorb 吸收
+enforce 实施，强制执行" class="w-full px-3 py-2 text-xs bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-indigo-500" __gcruniqueid="5"></textarea>
+        <div class="flex justify-end gap-2">
+          <button onclick="closeModal('importModal')" class="px-4 py-2 text-xs font-medium text-slate-600 bg-slate-100 rounded-xl">取消</button>
+          <button onclick="importFromPastedText()" class="px-4 py-2 text-xs font-semibold text-white bg-indigo-600 hover:bg-indigo-700 rounded-xl">确认导入文本</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 2. 生成故事弹窗 (#generatorModal) -->
+  <!-- ===================================================================== -->
+  <div id="generatorModal" class="fixed inset-0 z-40 hidden bg-slate-900/50 backdrop-blur-xs flex items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-white rounded-2xl max-w-xl w-full p-6 shadow-2xl border border-slate-200 space-y-4 my-auto">
+      <div class="flex items-center justify-between">
+        <h3 class="text-lg font-bold text-slate-900">✨ 智能编织语境故事</h3>
+        <button onclick="closeModal('generatorModal')" class="text-slate-400 hover:text-slate-600 text-xl">✕</button>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+        <!-- 目标词库 -->
+        <div>
+          <label class="block text-xs font-semibold text-slate-700 mb-1">1. 选择词库分组（默认首选导入词库）</label>
+          <select id="genGroupSelect" onchange="updateGenPreviewInfo()" class="w-full px-3 py-2 text-sm bg-slate-50 border border-slate-200 rounded-xl font-medium" __gcruniqueid="6"><option value="示例词库 · 核心高频" selected="">示例词库 · 核心高频 (19词)</option></select>
+        </div>
+
+        <!-- 生成模式 -->
+        <div>
+          <label class="block text-xs font-semibold text-slate-700 mb-1">2. 生成篇数模式</label>
+          <select id="genScopeMode" onchange="updateGenPreviewInfo()" class="w-full px-3 py-2 text-sm bg-slate-50 border border-slate-200 rounded-xl font-medium" __gcruniqueid="7">
+            <option value="single">单篇生成（优先抽取未覆盖单词）</option>
+            <option value="batch_all">整组拆分为多篇（覆盖全部剩余单词）</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- 文章风格三大类选择 -->
+      <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-200 space-y-2.5">
+        <label class="block text-xs font-bold text-slate-800">3. 选择文章风格</label>
+        <div class="grid grid-cols-3 gap-2">
+          <button type="button" onclick="selectStyleCategory('story')" id="styleCat_story" class="style-cat-btn py-2 px-2 text-xs font-semibold rounded-xl border transition bg-indigo-600 text-white border-indigo-600">
+            📖 故事类
+          </button>
+          <button type="button" onclick="selectStyleCategory('exam')" id="styleCat_exam" class="style-cat-btn py-2 px-2 text-xs font-semibold rounded-xl border transition bg-white text-slate-700 border-slate-200">
+            🎓 考试类
+          </button>
+          <button type="button" onclick="selectStyleCategory('custom')" id="styleCat_custom" class="style-cat-btn py-2 px-2 text-xs font-semibold rounded-xl border transition bg-white text-slate-700 border-slate-200">
+            ✍️ 自定义
+          </button>
+        </div>
+
+        <!-- 子类选择：故事类 -->
+        <div id="subStyleStoryBox">
+          <select id="storySubStyle" class="w-full px-3 py-2 text-xs bg-white border border-slate-200 rounded-xl text-slate-700 font-medium" __gcruniqueid="8">
+            <option value="奇幻童话（温暖治愈、森林魔法风格）">奇幻童话（温暖治愈、拟人动物魔法）</option>
+            <option value="浪漫爱情（唯美邂逅、书信与星夜）">浪漫爱情（唯美邂逅、书信与星夜）</option>
+            <option value="热血冒险（远航寻宝、探索未知大陆）">热血冒险（远航寻宝、探索未知大陆）</option>
+            <option value="烧脑悬疑（古堡侦探、线索推理反转）">烧脑悬疑（古堡侦探、线索推理反转）</option>
+            <option value="科幻未来（星际航行、人工智能觉醒）">科幻未来（星际航行、人工智能觉醒）</option>
+          </select>
+        </div>
+
+        <!-- 子类选择：考试类 -->
+        <div id="subStyleExamBox" class="hidden">
+          <select id="examSubStyle" class="w-full px-3 py-2 text-xs bg-white border border-slate-200 rounded-xl text-slate-700 font-medium" __gcruniqueid="9">
+            <option value="中高考真题阅读风（校园成长、科普说明、积极哲理）">中高考真题阅读风（校园成长、科普说明）</option>
+            <option value="大学英语四六级阅读风（社会热点、科技文化、议论分析）">大学英语四六级阅读风（社会热点、科技文化）</option>
+            <option value="考研英语核心外刊风（学术逻辑、商业经济、深度思辨）">考研英语核心外刊风（学术逻辑、深度思辨）</option>
+          </select>
+        </div>
+
+        <!-- 子类选择：自定义 -->
+        <div id="subStyleCustomBox" class="hidden">
+          <input id="customStyleInput" type="text" placeholder="请输入自定义风格，例如：武侠江湖风 / 职场商战日记 / 美食探店..." class="w-full px-3 py-2 text-xs bg-white border border-slate-200 rounded-xl" __gcruniqueid="10">
+        </div>
+      </div>
+
+      <!-- 词数与记忆短语选项 -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+        <div>
+          <label class="block text-xs font-semibold text-slate-700 mb-1">4. 每篇文章包含词数</label>
+          <select id="genWordCount" onchange="updateGenPreviewInfo()" class="w-full px-3 py-2 text-sm bg-slate-50 border border-slate-200 rounded-xl font-medium" __gcruniqueid="11">
+            <option value="15">15 词 / 篇（轻快短篇）</option>
+            <option value="20" selected="">20 词 / 篇（标准记忆量）</option>
+            <option value="30">30 词 / 篇（高密度长篇）</option>
+          </select>
+        </div>
+
+        <div class="flex flex-col justify-center space-y-2 pt-1">
+          <label class="flex items-center gap-2 text-xs font-medium text-slate-700 cursor-pointer">
+            <input id="includePhrasesCheck" type="checkbox" checked="" class="rounded text-indigo-600 focus:ring-indigo-500">
+            <span>在文章中融入单词记忆短语</span>
+          </label>
+          <label class="flex items-center gap-2 text-xs font-medium text-slate-700 cursor-pointer">
+            <input id="serialConnectCheck" type="checkbox" checked="" class="rounded text-indigo-600 focus:ring-indigo-500">
+            <span>多篇生成时保持剧情连载衔接</span>
+          </label>
+        </div>
+      </div>
+
+      <div>
+        <label class="block text-xs font-semibold text-slate-700 mb-1">5. 指定融入的记忆短语（可选，逗号分隔）</label>
+        <input id="customPhrasesInput" type="text" placeholder="例如：abandon bad habits, take action, make progress（留空则由AI自动匹配）" class="w-full px-3 py-2 text-xs bg-slate-50 border border-slate-200 rounded-xl" __gcruniqueid="12">
+      </div>
+
+      <div id="genPreviewBanner" class="p-3 rounded-xl bg-indigo-50 text-indigo-800 text-xs font-medium">
+        <!-- 动态提示 -->
+      </div>
+
+      <div class="flex justify-end gap-2 pt-2">
+        <button onclick="closeModal('generatorModal')" class="px-4 py-2 text-xs font-medium text-slate-600 bg-slate-100 rounded-xl">取消</button>
+        <button id="startGenerateBtn" onclick="executeStoryGeneration()" class="px-5 py-2.5 text-xs font-bold text-white bg-indigo-600 hover:bg-indigo-700 rounded-xl shadow-sm flex items-center gap-1.5">
+          <span>🚀 开始生成</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 3. 词库精细管理弹窗 (#wordManagerModal) -->
+  <!-- ===================================================================== -->
+  <div id="wordManagerModal" class="fixed inset-0 z-40 hidden bg-slate-900/50 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-3xl w-full p-6 shadow-2xl border border-slate-200 flex flex-col max-h-[88vh]">
+      <div class="flex items-center justify-between pb-3 border-b border-slate-100">
+        <div>
+          <h3 class="text-lg font-bold text-slate-900">🗂️ 词库精细管理与联网补全</h3>
+          <p class="text-xs text-slate-500">支持单个/批量删词、行内编辑释义、手动添词及一键网络词典补全</p>
+        </div>
+        <button onclick="closeModal('wordManagerModal')" class="text-slate-400 hover:text-slate-600 text-xl">✕</button>
+      </div>
+
+      <!-- 顶部工具栏 -->
+      <div class="py-3 space-y-2.5 border-b border-slate-100">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="flex items-center gap-2">
+            <select id="wmGroupSelect" onchange="renderWordManagerList()" class="px-3 py-1.5 text-xs font-semibold bg-slate-50 border border-slate-200 rounded-xl" __gcruniqueid="13"></select>
+            <button onclick="deleteCurrentWmGroup()" class="px-2.5 py-1.5 text-xs font-medium text-rose-600 bg-rose-50 hover:bg-rose-100 rounded-xl">
+              🗑️ 删除整组
+            </button>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2">
+            <button id="wmAutoFillBtn" onclick="batchFillMissingMeaningsInWm()" class="px-3 py-1.5 text-xs font-semibold bg-sky-50 hover:bg-sky-100 text-sky-700 border border-sky-200 rounded-xl transition">
+              🌐 一键网络补全本组缺失释义
+            </button>
+          </div>
+        </div>
+
+        <!-- 添加单个新词 -->
+        <div class="flex flex-wrap items-center gap-2 bg-slate-50 p-2 rounded-xl">
+          <input id="wmNewWordInput" type="text" placeholder="新英文单词 (如 enforce)" class="px-2.5 py-1.5 text-xs bg-white border border-slate-200 rounded-lg w-36 sm:w-44" __gcruniqueid="14">
+          <input id="wmNewMeaningInput" type="text" placeholder="中文释义（留空自动联网查词）" class="flex-1 min-w-[150px] px-2.5 py-1.5 text-xs bg-white border border-slate-200 rounded-lg" __gcruniqueid="15">
+          <button onclick="addSingleWordToWmGroup()" class="px-3 py-1.5 text-xs font-semibold bg-indigo-600 hover:bg-indigo-700 text-white rounded-lg">
+            + 添加单词
+          </button>
+        </div>
+
+        <!-- 筛选与批量删除 -->
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="flex items-center gap-2">
+            <input id="wmSearchInput" type="text" oninput="renderWordManagerList()" placeholder="搜索词库..." class="px-2.5 py-1.5 text-xs bg-slate-50 border border-slate-200 rounded-lg w-36" __gcruniqueid="16">
+            <select id="wmFilterSelect" onchange="renderWordManagerList()" class="px-2.5 py-1.5 text-xs bg-slate-50 border border-slate-200 rounded-lg" __gcruniqueid="17">
+              <option value="ALL">全部单词</option>
+              <option value="NO_MEANING">暂无释义的词</option>
+              <option value="COVERED">已生成故事的词</option>
+              <option value="UNCOVERED">未生成故事的词</option>
+            </select>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-1.5">
+            <button onclick="toggleSelectAllFilteredWords()" class="px-2.5 py-1 text-xs bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-lg">全选当前</button>
+            <button onclick="selectCoveredWordsInWm()" class="px-2.5 py-1 text-xs bg-indigo-50 hover:bg-indigo-100 text-indigo-700 rounded-lg">勾选已生成故事词</button>
+            <button id="wmBatchDeleteBtn" onclick="batchDeleteSelectedWords()" disabled="" class="px-2.5 py-1 text-xs font-semibold bg-rose-600 disabled:bg-slate-300 text-white rounded-lg transition">
+              批量删除 (0)
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 单词表格列表 -->
+      <div id="wmWordListContainer" class="flex-1 overflow-y-auto divide-y divide-slate-100 custom-scrollbar py-1">
+        <!-- 动态渲染 -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 4. 自定义记忆计划弹窗 (#studyPlanModal) -->
+  <!-- ===================================================================== -->
+  <div id="studyPlanModal" class="fixed inset-0 z-40 hidden bg-slate-900/50 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-2xl w-full p-6 shadow-2xl border border-slate-200 flex flex-col max-h-[88vh] space-y-4">
+      <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+        <div>
+          <h3 class="text-lg font-bold text-slate-900">📅 自定义每日记忆计划</h3>
+          <p class="text-xs text-slate-500">根据导入词库总量，按每日背诵数量或计划天数自动拆分每日任务</p>
+        </div>
+        <button onclick="closeModal('studyPlanModal')" class="text-slate-400 hover:text-slate-600 text-xl">✕</button>
+      </div>
+
+      <!-- 计划参数配置 -->
+      <div class="bg-emerald-50/70 border border-emerald-200 rounded-2xl p-4 space-y-3">
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">选择词库分组</label>
+            <select id="planGroupSelect" onchange="syncPlanInputs('group')" class="w-full px-3 py-2 text-xs bg-white border border-slate-200 rounded-xl font-medium" __gcruniqueid="18"></select>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">每天背诵单词数</label>
+            <input id="planDailyCountInput" type="number" min="5" max="200" value="20" oninput="syncPlanInputs('daily')" class="w-full px-3 py-2 text-xs bg-white border border-slate-200 rounded-xl font-bold text-emerald-700" __gcruniqueid="19">
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">预计完成天数</label>
+            <input id="planDaysInput" type="number" min="1" max="365" value="5" oninput="syncPlanInputs('days')" class="w-full px-3 py-2 text-xs bg-white border border-slate-200 rounded-xl font-bold text-indigo-700" __gcruniqueid="20">
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between pt-1">
+          <span id="planCalcSummary" class="text-xs text-emerald-800 font-medium"></span>
+          <button onclick="generateCustomStudyPlan()" class="px-4 py-2 text-xs font-bold bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl shadow-xs">
+            ✨ 生成/更新每日计划
+          </button>
+        </div>
+      </div>
+
+      <!-- 每日任务列表 -->
+      <div id="studyPlanDaysList" class="flex-1 overflow-y-auto space-y-2.5 custom-scrollbar pr-1">
+        <!-- 动态渲染 -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 5. 生词本侧边抽屉 (#vocabDrawer) -->
+  <!-- ===================================================================== -->
+  <div id="vocabDrawer" class="fixed inset-0 z-40 hidden bg-slate-900/40 backdrop-blur-xs flex justify-end">
+    <div class="bg-white w-full max-w-md h-full shadow-2xl flex flex-col border-l border-slate-200">
+      <div class="p-5 border-b border-slate-100 flex items-center justify-between">
+        <div>
+          <h3 class="text-lg font-bold text-slate-900">⭐ 我的生词本</h3>
+          <p class="text-xs text-slate-500">支持闪卡释义自测与拼写默写检测</p>
+        </div>
+        <button onclick="closeVocabDrawer()" class="text-slate-400 hover:text-slate-600 text-xl">✕</button>
+      </div>
+
+      <div class="p-4 bg-amber-50/60 border-b border-amber-100 space-y-2.5">
+        <div class="flex items-center gap-2">
+          <select id="drawerGroupFilter" onchange="renderStarredDrawerList()" class="flex-1 px-3 py-1.5 text-xs bg-white border border-slate-200 rounded-xl" __gcruniqueid="21"><option value="ALL">全部词库分组</option><option value="示例词库 · 核心高频">示例词库 · 核心高频</option></select>
+          <button onclick="exportStarredCSV()" class="px-3 py-1.5 text-xs font-medium bg-white hover:bg-slate-50 border border-slate-200 rounded-xl text-slate-700">
+            导出CSV
+          </button>
+        </div>
+
+        <div class="grid grid-cols-2 gap-2">
+          <button onclick="openReviewModal('flashcard')" class="py-2 px-3 text-xs font-bold bg-amber-500 hover:bg-amber-600 text-white rounded-xl shadow-xs transition">
+            🃏 闪卡释义检测
+          </button>
+          <button onclick="openReviewModal('spelling')" class="py-2 px-3 text-xs font-bold bg-indigo-600 hover:bg-indigo-700 text-white rounded-xl shadow-xs transition">
+            ⌨️ 单词拼写检测
+          </button>
+        </div>
+      </div>
+
+      <div id="starredListContainer" class="flex-1 overflow-y-auto p-4 space-y-2.5 custom-scrollbar">
+        <!-- 动态渲染 -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 6. 生词复习检测弹窗：支持【闪卡检测】与【拼写检测】 (#reviewModal) -->
+  <!-- ===================================================================== -->
+  <div id="reviewModal" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-2xl border border-slate-200 space-y-4">
+      <div class="flex items-center justify-between">
+        <div class="flex items-center gap-2 bg-slate-100 p-1 rounded-xl">
+          <button id="modeTabFlashcard" onclick="switchReviewMode('flashcard')" class="px-3 py-1 text-xs font-bold rounded-lg transition bg-white text-slate-900 shadow-2xs">
+            🃏 闪卡检测
+          </button>
+          <button id="modeTabSpelling" onclick="switchReviewMode('spelling')" class="px-3 py-1 text-xs font-bold rounded-lg transition text-slate-600">
+            ⌨️ 拼写检测
+          </button>
+        </div>
+        <button onclick="closeModal('reviewModal')" class="text-slate-400 hover:text-slate-600 text-xl">✕</button>
+      </div>
+
+      <div class="flex items-center justify-between text-xs text-slate-500">
+        <span id="reviewProgressText">进度：1 / 5</span>
+        <span id="reviewScoreText" class="font-semibold text-emerald-600">已掌握：0</span>
+      </div>
+
+      <!-- 卡片主体 -->
+      <div id="reviewCardBody" class="bg-slate-50 border border-slate-200 rounded-2xl p-6 text-center space-y-4 min-h-[230px] flex flex-col justify-center">
+        <!-- 动态渲染 -->
+      </div>
+
+      <div class="flex items-center justify-between gap-2 pt-1">
+        <button onclick="prevReviewCard()" class="px-3 py-2 text-xs font-medium bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl">
+          ← 上一词
+        </button>
+        <button onclick="markCurrentReviewMastered()" class="px-4 py-2 text-xs font-bold bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl shadow-xs">
+          ✅ 已记住（移出生词本）
+        </button>
+        <button onclick="nextReviewCard()" class="px-3 py-2 text-xs font-medium bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl">
+          下一词 →
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 全局轻提示 Toast -->
+  <div id="toastBox" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden px-4 py-2.5 rounded-xl bg-slate-900 text-white text-xs font-medium shadow-lg transition-all">
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. 核心数据结构与内置演示数据
+    // =========================================================================
+    const STORAGE_KEY = "wordstory_app_state_v4";
+
+    const DEFAULT_WORDS = [
+      { word: "abandon", phonetic: "/əˈbændən/", meaning: "v. 放弃，抛弃", phrase: "abandon bad habits 改掉坏习惯" },
+      { word: "abroad", phonetic: "/əˈbrɔːd/", meaning: "adv. 在国外，到国外", phrase: "study abroad 出国求学" },
+      { word: "absorb", phonetic: "/əbˈzɔːrb/", meaning: "v. 吸收，理解", phrase: "absorb knowledge 吸收知识" },
+      { word: "academic", phonetic: "/ˌækəˈdemɪk/", meaning: "adj. 学术的，学院的", phrase: "academic research 学术研究" },
+      { word: "accumulate", phonetic: "/əˈkjuːmjəleɪt/", meaning: "v. 积累，积聚", phrase: "accumulate experience 积累经验" },
+      { word: "achieve", phonetic: "/əˈtʃiːv/", meaning: "v. 实现，达到", phrase: "achieve one's goal 实现目标" },
+      { word: "ambition", phonetic: "/æmˈbɪʃn/", meaning: "n. 雄心，抱负", phrase: "full of ambition 充满抱负" },
+      { word: "analyze", phonetic: "/ˈænəlaɪz/", meaning: "v. 分析，解析", phrase: "analyze the problem 分析问题" },
+      { word: "angle", phonetic: "/ˈæŋɡl/", meaning: "n. 角度，视角", phrase: "from a new angle 从新角度" },
+      { word: "approach", phonetic: "/əˈproʊtʃ/", meaning: "v. 靠近，处理 n. 方法", phrase: "approach the answer 接近答案" },
+      { word: "anxiety", phonetic: "/æŋˈzaɪəti/", meaning: "n. 焦虑，忧虑", phrase: "relieve anxiety 缓解焦虑" },
+      { word: "adjust", phonetic: "/əˈdʒʌst/", meaning: "v. 调整，适应", phrase: "adjust breathing 调整呼吸" },
+      { word: "adequate", phonetic: "/ˈædɪkwət/", meaning: "adj. 充足的，足够的", phrase: "adequate sleep 充足的睡眠" },
+      { word: "affect", phonetic: "/əˈfekt/", meaning: "v. 影响，打动", phrase: "affect performance 影响表现" },
+      { word: "arise", phonetic: "/əˈraɪz/", meaning: "v. 出现，产生", phrase: "difficulties arise 困难出现" },
+      { word: "appreciate", phonetic: "/əˈpriːʃieɪt/", meaning: "v. 欣赏，感激", phrase: "appreciate efforts 赏识努力" },
+      { word: "assess", phonetic: "/əˈses/", meaning: "v. 评估，评定", phrase: "assess progress 评估进步" },
+      { word: "admire", phonetic: "/ədˈmaɪər/", meaning: "v. 钦佩，赞美", phrase: "admire self-discipline 钦佩自律" },
+      { word: "adopt", phonetic: "/əˈdɑːpt/", meaning: "v. 采用，收养", phrase: "adopt a new method 采用新方法" }
+    ];
+
+    const DEFAULT_STORY = {
+      id: "demo_story_1",
+      groupName: "示例词库 · 核心高频",
+      title: "故事一 · 小狐狸阿宝魔法求学记",
+      styleLabel: "故事类 · 奇幻童话",
+      content: "小狐狸阿宝决定 abandon bad habits，跟着候鸟飞去 abroad 求学。他努力 absorb academic 魔法，每天 accumulate 星星能量，终于 achieve 了愿望。他的 ambition 是成为森林里最棒的魔法师：遇到难题就冷静 analyze，换个 angle 去 approach 答案；当 anxiety 袭来时就 adjust 呼吸，保证 adequate 睡眠，因为坏情绪会 affect 法力。每当困难 arise 时，老树精导师总会 appreciate 他的坚持。年底学院 assess 了他的进步，连猫头鹰教授也 admire 这份自律。最终阿宝成功 adopt 了新的高阶咒语！",
+      targetWords: DEFAULT_WORDS.map(w => w.word),
+      phrases: [
+        "abandon bad habits",
+        "from a new angle",
+        "adequate sleep",
+        "assess progress"
+      ],
+      createdAt: Date.now()
+    };
+
+    let appState = {
+      groups: {
+        "示例词库 · 核心高频": [...DEFAULT_WORDS]
+      },
+      stories: [DEFAULT_STORY],
+      activeGroup: "示例词库 · 核心高频",
+      activeStoryId: "demo_story_1",
+      starredWords: {}, // { wordLower: { word, phonetic, meaning, phrase, groupName, addedAt } }
+      studyPlans: {},   // { groupName: { dailyCount, totalDays, createdAt, days: [{ day, words: [], completed: false }] } }
+      customStyleCategory: "story"
+    };
+
+    let currentPopWordObj = null;
+    let wmSelectedWords = new Set();
+    let reviewState = {
+      mode: "flashcard", // 'flashcard' | 'spelling'
+      list: [],
+      index: 0,
+      revealed: false,
+      masteredCount: 0,
+      spellChecked: false,
+      spellCorrect: false
+    };
+
+    // =========================================================================
+    // 2. 初始化与本地存储读写
+    // =========================================================================
+    function loadState() {
+      try {
+        if (window.__PRELOADED_WORDSTORY_STATE__ && window.__PRELOADED_WORDSTORY_STATE__.groups) {
+          appState = { ...appState, ...window.__PRELOADED_WORDSTORY_STATE__ };
+        }
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (parsed && parsed.groups && Object.keys(parsed.groups).length > 0) {
+            appState = { ...appState, ...parsed };
+          }
+        }
+      } catch (e) {
+        console.warn("读取本地缓存失败，使用默认配置:", e);
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
+      } catch (e) {
+        console.warn("保存本地缓存失败:", e);
+      }
+    }
+
+    function showToast(msg) {
+      const box = document.getElementById("toastBox");
+      if (!box) return;
+      box.textContent = msg;
+      box.classList.remove("hidden");
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => box.classList.add("hidden"), 2800);
+    }
+
+    function escapeHtml(str) {
+      if (!str) return "";
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    // =========================================================================
+    // 3. 音节拆分算法 & 词形还原匹配
+    // =========================================================================
+    function splitSyllables(word) {
+      const clean = (word || "").toLowerCase().replace(/[^a-z]/g, "");
+      if (clean.length <= 3) return clean;
+      // 常见教学助记音节对照优化（如 enforce -> en·for·ce）
+      const specialMap = {
+        enforce: "en·for·ce",
+        abandon: "a·ban·don",
+        accumulate: "ac·cu·mu·la·te",
+        appreciate: "ap·pre·ci·a·te",
+        adequate: "ad·e·qua·te",
+        academic: "ac·a·dem·ic"
+      };
+      if (specialMap[clean]) return specialMap[clean];
+
+      // 基于英文元音辅音音节切分规则（包含静音 -ce/-te/-le/-se/-ge 教学拆解）
+      const syllableRegex = /[^aeiouy]*[aeiouy]+(?:[^aeiouy](?=[^aeiouy])|[^aeiouy](?=$))?/gi;
+      const parts = clean.match(syllableRegex);
+      if (!parts || parts.length <= 1) return clean;
+      if (parts.length > 1 && parts[parts.length - 1] === "e") {
+        const last = parts.pop();
+        const prev = parts[parts.length - 1];
+        if (prev.length >= 3 && /[bcdfglmnprstvz]$/.test(prev)) {
+          parts[parts.length - 1] = prev.slice(0, -1);
+          parts.push(prev.slice(-1) + last);
+        } else {
+          parts[parts.length - 1] += last;
+        }
+      }
+      return parts.join("·");
+    }
+
+    function findWordEntryInGroup(rawToken, groupName) {
+      const lower = rawToken.toLowerCase();
+      const list = appState.groups[groupName] || [];
+      // 1. 精确匹配
+      let found = list.find(item => item.word.toLowerCase() === lower);
+      if (found) return found;
+
+      // 2. 常见英语词形还原匹配 (复数、过去式、进行时)
+      const candidates = [];
+      if (lower.endsWith("ies") && lower.length > 4) candidates.push(lower.slice(0, -3) + "y");
+      if (lower.endsWith("es") && lower.length > 3) candidates.push(lower.slice(0, -2));
+      if (lower.endsWith("s") && lower.length > 3) candidates.push(lower.slice(0, -1));
+      if (lower.endsWith("ied") && lower.length > 4) candidates.push(lower.slice(0, -3) + "y");
+      if (lower.endsWith("ed") && lower.length > 3) {
+        candidates.push(lower.slice(0, -2));
+        candidates.push(lower.slice(0, -1));
+      }
+      if (lower.endsWith("ing") && lower.length > 4) {
+        candidates.push(lower.slice(0, -3));
+        candidates.push(lower.slice(0, -3) + "e");
+      }
+
+      for (const cand of candidates) {
+        found = list.find(item => item.word.toLowerCase() === cand);
+        if (found) return found;
+      }
+
+      // 3. 在所有词库中兜底查找
+      for (const gName of Object.keys(appState.groups)) {
+        found = (appState.groups[gName] || []).find(item => item.word.toLowerCase() === lower);
+        if (found) return found;
+      }
+      return null;
+    }
+
+    function getCoveredWordsSet(groupName) {
+      const covered = new Set();
+      appState.stories
+        .filter(s => s.groupName === groupName)
+        .forEach(s => (s.targetWords || []).forEach(w => covered.add(w.toLowerCase())));
+      return covered;
+    }
+
+    // =========================================================================
+    // 4. 页面核心渲染逻辑
+    // =========================================================================
+    function renderGroupSelectors() {
+      const groupNames = Object.keys(appState.groups || {});
+      if (groupNames.length === 0) return;
+
+      if (!appState.activeGroup || !appState.groups[appState.activeGroup]) {
+        appState.activeGroup = groupNames[0];
+      }
+
+      const mainSelect = document.getElementById("groupSelect");
+      if (mainSelect) {
+        mainSelect.innerHTML = groupNames.map(name => {
+          const count = (appState.groups[name] || []).length;
+          const selected = name === appState.activeGroup ? "selected" : "";
+          return `<option value="${escapeHtml(name)}" ${selected}>${escapeHtml(name)} (${count}词)</option>`;
+        }).join("");
+      }
+
+      const genSelect = document.getElementById("genGroupSelect");
+      if (genSelect) {
+        const currentGenVal = appState.groups[genSelect.value] ? genSelect.value : appState.activeGroup;
+        genSelect.innerHTML = groupNames.map(name => {
+          const count = (appState.groups[name] || []).length;
+          const selected = name === currentGenVal ? "selected" : "";
+          return `<option value="${escapeHtml(name)}" ${selected}>${escapeHtml(name)} (${count}词)</option>`;
+        }).join("");
+      }
+
+      const drawerFilter = document.getElementById("drawerGroupFilter");
+      if (drawerFilter) {
+        const prevFilter = drawerFilter.value || "ALL";
+        const options = [`<option value="ALL">全部词库分组</option>`];
+        groupNames.forEach(name => {
+          const selected = name === prevFilter ? "selected" : "";
+          options.push(`<option value="${escapeHtml(name)}" ${selected}>${escapeHtml(name)}</option>`);
+        });
+        drawerFilter.innerHTML = options.join("");
+      }
+    }
+
+    function renderGroupSummary() {
+      const card = document.getElementById("groupSummaryCard");
+      if (!card) return;
+      const gName = appState.activeGroup;
+      const words = appState.groups[gName] || [];
+      const coveredSet = getCoveredWordsSet(gName);
+      const coveredCount = words.filter(w => coveredSet.has(w.word.toLowerCase())).length;
+      const remainingCount = Math.max(0, words.length - coveredCount);
+      const pct = words.length > 0 ? Math.round((coveredCount / words.length) * 100) : 0;
+
+      card.innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-4">
+          <div class="space-y-1">
+            <div class="flex items-center gap-2">
+              <span class="px-2.5 py-0.5 text-xs font-bold bg-indigo-100 text-indigo-700 rounded-lg">当前词库</span>
+              <h2 class="text-base sm:text-lg font-bold text-slate-900">${escapeHtml(gName)}</h2>
+            </div>
+            <p class="text-xs text-slate-500">
+              共 <strong class="text-slate-800">${words.length}</strong> 词 · 已编入故事 <strong class="text-indigo-600">${coveredCount}</strong> 词 · 剩余未生成 <strong class="text-amber-600">${remainingCount}</strong> 词
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2">
+            <button onclick="openStudyPlanModal()" class="px-3 py-1.5 text-xs font-semibold bg-emerald-50 hover:bg-emerald-100 text-emerald-700 border border-emerald-200 rounded-xl transition">
+              📅 制定背诵计划
+            </button>
+            <button onclick="openGeneratorModal('batch_all')" class="px-3.5 py-1.5 text-xs font-semibold bg-indigo-50 hover:bg-indigo-100 text-indigo-700 border border-indigo-200 rounded-xl transition">
+              📚 整组拆分多篇生成
+            </button>
+          </div>
+        </div>
+
+        <div class="mt-3">
+          <div class="flex justify-between text-[11px] text-slate-500 mb-1">
+            <span>词库故事覆盖进度</span>
+            <span class="font-semibold text-indigo-600">${pct}%</span>
+          </div>
+          <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
+            <div class="h-full bg-indigo-600 rounded-full transition-all duration-300" style="width: ${pct}%"></div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderStudyPlanQuickBanner() {
+      const banner = document.getElementById("studyPlanQuickBanner");
+      if (!banner) return;
+      const plan = appState.studyPlans[appState.activeGroup];
+      if (!plan || !plan.days || plan.days.length === 0) {
+        banner.classList.add("hidden");
+        return;
+      }
+
+      banner.classList.remove("hidden");
+      const completedDays = plan.days.filter(d => d.completed).length;
+      const nextDayObj = plan.days.find(d => !d.completed) || plan.days[plan.days.length - 1];
+
+      banner.innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="text-xs font-bold text-emerald-800">📅 记忆计划进行中（已完成 ${completedDays}/${plan.days.length} 天）</span>
+              <span class="px-2 py-0.5 text-[11px] bg-white text-emerald-700 rounded-full border border-emerald-200 font-medium">
+                每日 ${plan.dailyCount} 词
+              </span>
+            </div>
+            <p class="text-xs text-emerald-700 mt-1">
+              当前任务：<strong>Day ${nextDayObj.day}</strong>（共 ${nextDayObj.words.length} 词：${nextDayObj.words.slice(0, 5).join(", ")}${nextDayObj.words.length > 5 ? "..." : ""}）
+            </p>
+          </div>
+          <div class="flex items-center gap-2">
+            <button onclick="generateStoryForPlanDay(${nextDayObj.day - 1})" class="px-3 py-1.5 text-xs font-semibold bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl transition">
+              ✨ 为 Day ${nextDayObj.day} 生成故事
+            </button>
+            <button onclick="openStudyPlanModal()" class="px-3 py-1.5 text-xs font-medium bg-white hover:bg-emerald-50 text-emerald-700 border border-emerald-200 rounded-xl transition">
+              查看全部日程
+            </button>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderStoryTabs() {
+      const container = document.getElementById("storyTabsContainer");
+      if (!container) return;
+      const groupStories = appState.stories.filter(s => s.groupName === appState.activeGroup);
+
+      if (groupStories.length === 0) {
+        container.innerHTML = `<span class="text-xs text-slate-400 py-1">当前词库尚未生成故事</span>`;
+        return;
+      }
+
+      if (!groupStories.some(s => s.id === appState.activeStoryId)) {
+        appState.activeStoryId = groupStories[0].id;
+      }
+
+      container.innerHTML = groupStories.map((st, idx) => {
+        const active = st.id === appState.activeStoryId;
+        return `
+          <button onclick="selectStory('${st.id}')" class="shrink-0 px-3.5 py-2 rounded-xl text-xs font-semibold border transition flex items-center gap-1.5 ${
+            active
+              ? "bg-indigo-600 text-white border-indigo-600 shadow-xs"
+              : "bg-white hover:bg-slate-50 text-slate-700 border-slate-200"
+          }">
+            <span>篇 ${idx + 1}</span>
+            <span class="max-w-[140px] truncate">${escapeHtml(st.title.replace(/^故事[一二三四五六七八九十\d]+\s*[·・]\s*/, ""))}</span>
+          </button>
+        `;
+      }).join("");
+    }
+
+    function renderStoryReader() {
+      const reader = document.getElementById("storyReaderCard");
+      const exportBar = document.getElementById("storyExportActions");
+      if (!reader) return;
+
+      const groupStories = appState.stories.filter(s => s.groupName === appState.activeGroup);
+      const story = groupStories.find(s => s.id === appState.activeStoryId);
+
+      if (!story) {
+        if (exportBar) exportBar.classList.add("hidden");
+        reader.innerHTML = `
+          <div class="text-center py-12 space-y-3">
+            <div class="text-4xl">📖</div>
+            <h3 class="text-base font-bold text-slate-800">「${escapeHtml(appState.activeGroup)}」还没有语境故事</h3>
+            <p class="text-xs text-slate-500 max-w-md mx-auto">点击下方按钮，系统将优先抽取您导入的单词，结合记忆短语为您生成故事或考试风格文章。</p>
+            <div class="pt-2 flex justify-center gap-2">
+              <button onclick="openGeneratorModal('single')" class="px-4 py-2 text-xs font-bold bg-indigo-600 hover:bg-indigo-700 text-white rounded-xl shadow-xs">
+                ✨ 生成第一篇文章
+              </button>
+              <button onclick="openGeneratorModal('batch_all')" class="px-4 py-2 text-xs font-semibold bg-indigo-50 hover:bg-indigo-100 text-indigo-700 rounded-xl">
+                📚 整组拆分多篇生成
+              </button>
+            </div>
+          </div>
+        `;
+        return;
+      }
+
+      if (exportBar) exportBar.classList.remove("hidden");
+
+      const targetSet = new Set((story.targetWords || []).map(w => w.toLowerCase()));
+      // 实时防剧透过滤：去除正文中可能残留的括号中文释义，确保必须点击单词才显示中文释义
+      const sanitizedContent = (story.content || "").replace(/[（(][^）)]*[\u4e00-\u9fa5]+[^）)]*[）)]/g, "");
+      // 将正文中的英文单词包裹为可点击的 token
+      const formattedHtml = escapeHtml(sanitizedContent)
+        .split(/\n+/)
+        .map(para => {
+          const tokenized = para.replace(/([A-Za-z]{2,})/g, (match) => {
+            const lower = match.toLowerCase();
+            const entry = findWordEntryInGroup(lower, story.groupName);
+            const isTarget = targetSet.has(lower) || (entry && targetSet.has(entry.word.toLowerCase()));
+            const isStarred = !!appState.starredWords[lower] || (entry && !!appState.starredWords[entry.word.toLowerCase()]);
+            let cls = "word-token";
+            if (isTarget) cls += " word-target";
+            if (isStarred) cls += " word-starred";
+            return `<span class="${cls}" onclick="handleWordClick(event, '${escapeHtml(match)}')">${match}</span>`;
+          });
+          return `<p class="story-paragraph text-base sm:text-[17px] text-slate-800 mb-4">${tokenized}</p>`;
+        })
+        .join("");
+
+      const phrasesHtml = (story.phrases && story.phrases.length > 0)
+        ? `
+          <div class="mt-6 pt-5 border-t border-slate-100">
+            <h4 class="text-xs font-bold text-indigo-700 uppercase tracking-wider mb-2.5">💡 本文融入的记忆短语与核心搭配（点击短语中的单词可查中文释义）</h4>
+            <div class="flex flex-wrap gap-2">
+              ${story.phrases.map(p => {
+                const rawPhrase = typeof p === "string" ? p : p.phrase;
+                // 去除可能残留的括号中文释义，保留纯英文短语供点击查词
+                const cleanPhrase = rawPhrase.replace(/[（(][^）)]*[\u4e00-\u9fa5]+[^）)]*[）)]/g, "").trim();
+                const tokenizedPhrase = escapeHtml(cleanPhrase).replace(/([A-Za-z]{2,})/g, (m) =>
+                  `<span class="word-token font-semibold text-indigo-700" onclick="handleWordClick(event, '${escapeHtml(m)}')">${m}</span>`
+                );
+                return `
+                  <span class="px-3 py-1.5 rounded-xl bg-indigo-50/70 border border-indigo-100 text-xs text-slate-700 font-medium">
+                    ${tokenizedPhrase}
+                  </span>
+                `;
+              }).join("")}
+            </div>
+          </div>
+        `
+        : "";
+
+      reader.innerHTML = `
+        <div class="flex flex-wrap items-start justify-between gap-3 pb-4 mb-5 border-b border-slate-100">
+          <div>
+            <div class="flex items-center gap-2 flex-wrap">
+              <span class="px-2.5 py-0.5 text-xs font-semibold bg-purple-50 text-purple-700 rounded-lg border border-purple-100">
+                ${escapeHtml(story.styleLabel || "语境故事")}
+              </span>
+              <span class="text-xs text-slate-400">包含 ${(story.targetWords || []).length} 个词库单词</span>
+            </div>
+            <h2 class="text-xl sm:text-2xl font-bold text-slate-900 mt-2">${escapeHtml(story.title)}</h2>
+          </div>
+
+          <div class="flex items-center gap-2">
+            <button onclick="openGeneratorModal('single')" class="px-3 py-1.5 text-xs font-semibold bg-indigo-50 hover:bg-indigo-100 text-indigo-700 rounded-xl transition">
+              + 续写下一篇
+            </button>
+            <button onclick="deleteCurrentStory()" class="px-2.5 py-1.5 text-xs text-slate-400 hover:text-rose-600 rounded-xl transition" title="删除当前文章">
+              🗑️
+            </button>
+          </div>
+        </div>
+
+        <div class="select-text">
+          ${formattedHtml}
+        </div>
+
+        ${phrasesHtml}
+      `;
+    }
+
+    function renderGroupWordBrowser() {
+      const grid = document.getElementById("groupWordBrowserGrid");
+      if (!grid) return;
+      const gName = appState.activeGroup;
+      const words = appState.groups[gName] || [];
+      const coveredSet = getCoveredWordsSet(gName);
+      const search = (document.getElementById("browserSearchInput")?.value || "").trim().toLowerCase();
+      const filter = document.getElementById("browserFilterSelect")?.value || "ALL";
+
+      const filtered = words.filter(item => {
+        const lower = item.word.toLowerCase();
+        const isCov = coveredSet.has(lower);
+        const isStar = !!appState.starredWords[lower];
+        if (filter === "UNCOVERED" && isCov) return false;
+        if (filter === "COVERED" && !isCov) return false;
+        if (filter === "STARRED" && !isStar) return false;
+        if (search && !lower.includes(search) && !(item.meaning || "").toLowerCase().includes(search)) return false;
+        return true;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `<div class="col-span-full text-center py-6 text-xs text-slate-400">没有符合筛选条件的单词</div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(item => {
+        const lower = item.word.toLowerCase();
+        const isCov = coveredSet.has(lower);
+        const isStar = !!appState.starredWords[lower];
+        return `
+          <div onclick="handleWordClick(event, '${escapeHtml(item.word)}')" class="p-2.5 rounded-xl border cursor-pointer transition hover:shadow-xs ${
+            isStar
+              ? "bg-amber-50/70 border-amber-200"
+              : isCov
+              ? "bg-indigo-50/40 border-indigo-100"
+              : "bg-slate-50/60 border-slate-200 hover:bg-white"
+          }">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-sm font-bold text-slate-800 truncate">${escapeHtml(item.word)}</span>
+              <span class="text-[10px] shrink-0">${isStar ? "⭐" : isCov ? "✅" : "⏳"}</span>
+            </div>
+            <p class="text-[11px] text-slate-500 truncate mt-0.5">${escapeHtml(item.meaning || "点击查释义")}</p>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function updateStarredBadges() {
+      const badge = document.getElementById("starredCountBadge");
+      if (badge) {
+        badge.textContent = Object.keys(appState.starredWords || {}).length;
+      }
+    }
+
+    function safeCallRender(fn) {
+      try {
+        if (typeof fn === "function") fn();
+      } catch (err) {
+        console.warn("局部渲染跳过:", err);
+      }
+    }
+
+    function renderAll() {
+      renderGroupSelectors();
+      safeCallRender(() => renderGroupSummary());
+      safeCallRender(() => renderStudyPlanQuickBanner());
+      safeCallRender(() => renderStoryTabs());
+      safeCallRender(() => renderStoryReader());
+      safeCallRender(() => renderGroupWordBrowser());
+      safeCallRender(() => updateStarredBadges());
+    }
+
+    // =========================================================================
+    // 5. 点击单词浮层、音节拆分、发音、标星与网络词典自动补全
+    // =========================================================================
+    window.speakText = function speakText(text) {
+      if (!text || !("speechSynthesis" in window)) return;
+      try {
+        window.speechSynthesis.cancel();
+        const utter = new SpeechSynthesisUtterance(text);
+        utter.lang = "en-US";
+        utter.rate = 0.92;
+        window.speechSynthesis.speak(utter);
+      } catch (e) {
+        console.warn("语音朗读失败:", e);
+      }
+    };
+
+    window.speakCurrentPopWord = function speakCurrentPopWord() {
+      if (currentPopWordObj?.word) {
+        window.speakText(currentPopWordObj.word);
+      }
+    };
+
+    function updatePopStarButtonState(lowerWord) {
+      const btn = document.getElementById("popStarBtn");
+      if (!btn) return;
+      const isStarred = !!appState.starredWords[lowerWord];
+      if (isStarred) {
+        btn.textContent = "⭐ 已标生词";
+        btn.className = "px-2.5 py-1 rounded-full text-xs font-semibold border transition bg-amber-100 text-amber-800 border-amber-300";
+      } else {
+        btn.textContent = "☆ 标记生词";
+        btn.className = "px-2.5 py-1 rounded-full text-xs font-semibold border transition bg-slate-50 hover:bg-amber-50 text-slate-600 border-slate-200";
+      }
+    }
+
+    window.handleWordClick = async function handleWordClick(event, rawWord) {
+      if (event) event.stopPropagation();
+      const cleanWord = (rawWord || "").trim();
+      if (!cleanWord) return;
+
+      const entry = findWordEntryInGroup(cleanWord, appState.activeGroup);
+      const displayWord = entry ? entry.word : cleanWord;
+      const lower = displayWord.toLowerCase();
+
+      currentPopWordObj = entry
+        ? { ...entry, groupName: appState.activeGroup }
+        : { word: displayWord, phonetic: "", meaning: "", phrase: "", groupName: appState.activeGroup };
+
+      const pop = document.getElementById("wordPopover");
+      document.getElementById("popWordTitle").textContent = displayWord;
+      document.getElementById("popSyllables").textContent = splitSyllables(displayWord);
+      document.getElementById("popPhonetic").textContent = currentPopWordObj.phonetic || "";
+      document.getElementById("popMeaning").textContent = currentPopWordObj.meaning || "正在联网查询中文释义...";
+
+      const phraseBox = document.getElementById("popPhraseBox");
+      const phraseText = document.getElementById("popPhraseText");
+      if (currentPopWordObj.phrase) {
+        phraseBox.classList.remove("hidden");
+        phraseText.textContent = currentPopWordObj.phrase;
+      } else {
+        phraseBox.classList.add("hidden");
+      }
+
+      updatePopStarButtonState(lower);
+
+      // 智能定位浮层，避免超出屏幕边界
+      pop.classList.remove("hidden");
+      const rect = event?.target?.getBoundingClientRect ? event.target.getBoundingClientRect() : { left: 40, bottom: 120, top: 100 };
+      const popWidth = Math.min(360, window.innerWidth - 24);
+      let left = rect.left;
+      if (left + popWidth > window.innerWidth - 12) {
+        left = Math.max(12, window.innerWidth - popWidth - 12);
+      }
+      let top = rect.bottom + 8;
+      if (top + 220 > window.innerHeight) {
+        top = Math.max(12, rect.top - 220);
+      }
+      pop.style.left = `${left}px`;
+      pop.style.top = `${top}px`;
+
+      // 若当前单词暂无中文释义，自动通过网络词典补全并写回词库
+      if (!currentPopWordObj.meaning) {
+        await window.fetchOnlineMeaningForPopWord();
+      }
+    };
+
+    window.closeWordPopover = function closeWordPopover() {
+      const pop = document.getElementById("wordPopover");
+      if (pop) pop.classList.add("hidden");
+    };
+
+    window.toggleStarCurrentPopWord = function toggleStarCurrentPopWord() {
+      if (!currentPopWordObj?.word) return;
+      const lower = currentPopWordObj.word.toLowerCase();
+      if (appState.starredWords[lower]) {
+        delete appState.starredWords[lower];
+        showToast(`已取消标记「${currentPopWordObj.word}」`);
+      } else {
+        appState.starredWords[lower] = {
+          word: currentPopWordObj.word,
+          phonetic: currentPopWordObj.phonetic || "",
+          meaning: currentPopWordObj.meaning || "",
+          phrase: currentPopWordObj.phrase || "",
+          groupName: currentPopWordObj.groupName || appState.activeGroup,
+          addedAt: Date.now()
+        };
+        showToast(`⭐ 已加入生词本：${currentPopWordObj.word}`);
+      }
+      saveState();
+      updatePopStarButtonState(lower);
+      updateStarredBadges();
+      renderStoryReader();
+      renderGroupWordBrowser();
+    };
+
+    async function lookupWordOnline(word) {
+      const clean = (word || "").trim();
+      if (!clean) return { phonetic: "", meaning: "", phrase: "" };
+
+      let phonetic = "";
+      let meaning = "";
+      let phrase = "";
+
+      // 1. 尝试 Free Dictionary API 获取音标
+      try {
+        const dictResp = await fetch(`https://api.dictionaryapi.dev/api/v2/entries/en/${encodeURIComponent(clean.toLowerCase())}`);
+        if (dictResp.ok) {
+          const dictData = await dictResp.json();
+          const first = dictData?.[0];
+          phonetic = first?.phonetic || (first?.phonetics?.find(p => p.text)?.text) || "";
+        }
+      } catch (e) {
+        // 忽略音标查询失败
+      }
+
+      // 2. 通过 Gemini 获取精准简明中文释义与常用短语搭配
+      try {
+        const apiKey = "";
+        const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${apiKey}`;
+        const resp = await fetch(apiUrl, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            contents: [{
+              parts: [{
+                text: `请给出英语单词 "${clean}" 的音标、简明中文释义（含词性，不超过20字，不要例句）以及1个常用英文短语搭配。仅返回JSON：{"phonetic":"/xxx/","meaning":"v. ...","phrase":"..."}`
+              }]
+            }],
+            generationConfig: { responseMimeType: "application/json" }
+          })
+        });
+        if (resp.ok) {
+          const data = await resp.json();
+          const txt = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+          if (txt) {
+            const parsed = JSON.parse(txt);
+            if (!phonetic && parsed.phonetic) phonetic = parsed.phonetic;
+            meaning = parsed.meaning || "";
+            phrase = parsed.phrase || "";
+          }
+        }
+      } catch (e) {
+        console.warn("网络释义查询异常:", e);
+      }
+
+      return { phonetic, meaning: meaning || "暂未查到释义，可手动编辑", phrase };
+    }
+
+    async function fetchOnlineMeaningForPopWord() {
+      if (!currentPopWordObj?.word) return;
+      const word = currentPopWordObj.word;
+      const btn = document.getElementById("popDictLookupBtn");
+      const meaningEl = document.getElementById("popMeaning");
+      if (btn) btn.textContent = "⏳ 查询中...";
+      if (meaningEl && !currentPopWordObj.meaning) {
+        meaningEl.textContent = "正在联网查询中文释义...";
+      }
+
+      const info = await lookupWordOnline(word);
+      if (btn) btn.textContent = "🌐 网络词典查义";
+
+      currentPopWordObj.phonetic = info.phonetic || currentPopWordObj.phonetic;
+      currentPopWordObj.meaning = info.meaning;
+      currentPopWordObj.phrase = info.phrase || currentPopWordObj.phrase;
+
+      // 同步回当前词库与生词本
+      const list = appState.groups[appState.activeGroup] || [];
+      const found = list.find(i => i.word.toLowerCase() === word.toLowerCase());
+      if (found) {
+        found.meaning = currentPopWordObj.meaning;
+        if (currentPopWordObj.phonetic) found.phonetic = currentPopWordObj.phonetic;
+        if (currentPopWordObj.phrase) found.phrase = currentPopWordObj.phrase;
+      }
+      if (appState.starredWords[word.toLowerCase()]) {
+        appState.starredWords[word.toLowerCase()].meaning = currentPopWordObj.meaning;
+        appState.starredWords[word.toLowerCase()].phonetic = currentPopWordObj.phonetic;
+        appState.starredWords[word.toLowerCase()].phrase = currentPopWordObj.phrase;
+      }
+      saveState();
+
+      if (document.getElementById("popWordTitle")?.textContent.toLowerCase() === word.toLowerCase()) {
+        document.getElementById("popPhonetic").textContent = currentPopWordObj.phonetic || "";
+        document.getElementById("popMeaning").textContent = currentPopWordObj.meaning;
+        if (currentPopWordObj.phrase) {
+          document.getElementById("popPhraseBox").classList.remove("hidden");
+          document.getElementById("popPhraseText").textContent = currentPopWordObj.phrase;
+        }
+      }
+      renderGroupWordBrowser();
+    }
+
+    // =========================================================================
+    // 6. 词库导入（ZIP / CSV / TXT / 粘贴）—— 仅提取单词与简明词义，过滤长例句
+    // =========================================================================
+    function cleanMeaningOnly(rawText) {
+      if (!rawText) return "";
+      let text = String(rawText).replace(/^["']|["']$/g, "").trim();
+      // 若包含常见例句分隔符（如 例句: / Example: / e.g. / ‖ / ★），截断例句部分
+      text = text.split(/(?:例句|例|Example|e\.g\.|‖|★|◆|【例】)/i)[0].trim();
+      // 移除夹杂在释义里的完整英文句子（连续3个及以上英文单词构成的句子）
+      text = text.replace(/[A-Za-z]+(?:\s+[A-Za-z,'"-]+){2,}[.!?。！？]?/g, " ").trim();
+      // 清理多余分隔符与空白
+      text = text.replace(/\s{2,}/g, " ").replace(/^[;；,，、/|]+|[;；,，、/|]+$/g, "").trim();
+      // 防止超长段落混入，只保留核心简明词义
+      if (text.length > 48) {
+        const parts = text.split(/[；;。]/);
+        text = parts[0].slice(0, 48).trim();
+      }
+      return text;
+    }
+
+    function parseCSVLineProperly(line) {
+      const cells = [];
+      let cur = "";
+      let inQuotes = false;
+      for (let i = 0; i < line.length; i++) {
+        const ch = line[i];
+        if (ch === '"') {
+          inQuotes = !inQuotes;
+        } else if (ch === "," && !inQuotes) {
+          cells.push(cur.trim());
+          cur = "";
+        } else {
+          cur += ch;
+        }
+      }
+      cells.push(cur.trim());
+      return cells;
+    }
+
+    function parseCSVOrTextContent(text) {
+      const lines = text.split(/\r?\n/).map(l => l.trim()).filter(Boolean);
+      const result = [];
+      const seen = new Set();
+
+      for (const line of lines) {
+        // 跳过常见表头
+        if (/^(word|单词|英文|序号|id|vocabulary)[,\t\s]/i.test(line)) continue;
+        // 分割 CSV 或空格/制表符
+        let parts = line.includes(",") ? parseCSVLineProperly(line) : line.split(/\t+|\s{2,}/);
+        if (parts.length === 1 && line.includes(" ")) {
+          const firstSpace = line.indexOf(" ");
+          parts = [line.slice(0, firstSpace), line.slice(firstSpace + 1)];
+        }
+
+        // 提取合法英文单词，并仅筛选出包含中文词性的简短释义列（跳过纯英文例句列）
+        let word = "";
+        let meaningCandidates = [];
+        for (let i = 0; i < parts.length; i++) {
+          const cell = parts[i].replace(/^["']|["']$/g, "").trim();
+          if (!cell) continue;
+          if (!word && /^[A-Za-z][A-Za-z-]{1,30}$/.test(cell)) {
+            word = cell;
+            continue;
+          }
+          if (!word) continue;
+          // 跳过序号、音标列（如 /.../ 或 [...]）
+          if (/^[\d.]+$/.test(cell) || /^[/\[].*[/\]]$/.test(cell)) continue;
+          // 跳过纯英文句子列（不含任何中文字符）
+          if (!/[\u4e00-\u9fa5]/.test(cell)) continue;
+          // 跳过明显的整句翻译（通常超过25个汉字且不含词性标记如 n. v. adj. adv.）
+          const hasPosTag = /\b(n|v|vt|vi|adj|adv|prep|conj|pron|num|art|int)\./i.test(cell);
+          const chineseCharsCount = (cell.match(/[\u4e00-\u9fa5]/g) || []).length;
+          if (!hasPosTag && chineseCharsCount > 22) continue;
+
+          const cleaned = cleanMeaningOnly(cell);
+          if (cleaned && /[\u4e00-\u9fa5]/.test(cleaned)) {
+            meaningCandidates.push(cleaned);
+          }
+        }
+
+        const meaning = meaningCandidates[0] || "";
+        if (word && !seen.has(word.toLowerCase())) {
+          seen.add(word.toLowerCase());
+          result.push({ word, phonetic: "", meaning, phrase: "" });
+        }
+      }
+      return result;
+    }
+
+    async function decodeFileBufferSmart(arrayBuffer) {
+      const utf8Decoder = new TextDecoder("utf-8");
+      const utf8Text = utf8Decoder.decode(arrayBuffer);
+      // 检测是否包含乱码替换符，若是则尝试 GBK
+      if (utf8Text.includes("\uFFFD")) {
+        try {
+          return new TextDecoder("gbk").decode(arrayBuffer);
+        } catch (e) {
+          return utf8Text;
+        }
+      }
+      return utf8Text;
+    }
+
+    async function handleFilesUpload(fileList) {
+      if (!fileList || fileList.length === 0) return;
+      let importedGroupsCount = 0;
+      let latestGroupName = "";
+
+      for (const file of fileList) {
+        const fileName = file.name;
+        if (fileName.toLowerCase().endsWith(".zip")) {
+          try {
+            const zip = await JSZip.loadAsync(file);
+            for (const [entryName, zipEntry] of Object.entries(zip.files)) {
+              if (zipEntry.dir || entryName.startsWith("__MACOSX") || entryName.split("/").pop().startsWith(".")) continue;
+              if (!/\.(csv|txt)$/i.test(entryName)) continue;
+              const buf = await zipEntry.async("arraybuffer");
+              const text = await decodeFileBufferSmart(buf);
+              const words = parseCSVOrTextContent(text);
+              if (words.length > 0) {
+                const cleanGroupName = entryName.split("/").pop().replace(/\.(csv|txt)$/i, "");
+                appState.groups[cleanGroupName] = words;
+                latestGroupName = cleanGroupName;
+                importedGroupsCount++;
+              }
+            }
+          } catch (err) {
+            showToast("ZIP 解压失败，请检查文件格式");
+          }
+        } else {
+          const buf = await file.arrayBuffer();
+          const text = await decodeFileBufferSmart(buf);
+          const words = parseCSVOrTextContent(text);
+          if (words.length > 0) {
+            const cleanGroupName = fileName.replace(/\.(csv|txt)$/i, "");
+            appState.groups[cleanGroupName] = words;
+            latestGroupName = cleanGroupName;
+            importedGroupsCount++;
+          }
+        }
+      }
+
+      if (importedGroupsCount > 0 && latestGroupName) {
+        // 将最新导入的词库置顶并设为当前激活词库
+        const reordered = { [latestGroupName]: appState.groups[latestGroupName] };
+        Object.keys(appState.groups).forEach(k => {
+          if (k !== latestGroupName) reordered[k] = appState.groups[k];
+        });
+        appState.groups = reordered;
+        appState.activeGroup = latestGroupName;
+        saveState();
+        closeModal("importModal");
+        renderAll();
+        showToast(`🎉 成功导入 ${importedGroupsCount} 个词库分组！已自动聚焦「${latestGroupName}」`);
+      } else {
+        showToast("未在文件中解析到有效英文单词，请检查格式");
+      }
+    }
+
+    function importFromPastedText() {
+      const rawText = document.getElementById("pasteWordsInput").value.trim();
+      if (!rawText) {
+        showToast("请先输入或粘贴单词列表");
+        return;
+      }
+      const gName = document.getElementById("pasteGroupName").value.trim() || `自定义词库_${new Date().toLocaleDateString()}`;
+      const words = parseCSVOrTextContent(rawText);
+      if (words.length === 0) {
+        showToast("未识别到有效英文单词");
+        return;
+      }
+      const reordered = { [gName]: words, ...appState.groups };
+      appState.groups = reordered;
+      appState.activeGroup = gName;
+      document.getElementById("pasteWordsInput").value = "";
+      saveState();
+      closeModal("importModal");
+      renderAll();
+      showToast(`✅ 已导入 ${words.length} 个单词到「${gName}」`);
+    }
+
+    // =========================================================================
+    // 7. 词库精细管理（删词、改释义、批量补全）
+    // =========================================================================
+    function openWordManagerModal() {
+      const wmSelect = document.getElementById("wmGroupSelect");
+      wmSelect.innerHTML = Object.keys(appState.groups).map(name =>
+        `<option value="${escapeHtml(name)}" ${name === appState.activeGroup ? "selected" : ""}>${escapeHtml(name)} (${appState.groups[name].length}词)</option>`
+      ).join("");
+      wmSelectedWords.clear();
+      renderWordManagerList();
+      openModal("wordManagerModal");
+    }
+
+    function renderWordManagerList() {
+      const gName = document.getElementById("wmGroupSelect").value;
+      const list = appState.groups[gName] || [];
+      const coveredSet = getCoveredWordsSet(gName);
+      const search = (document.getElementById("wmSearchInput").value || "").trim().toLowerCase();
+      const filter = document.getElementById("wmFilterSelect").value;
+
+      const filtered = list.filter(item => {
+        const lower = item.word.toLowerCase();
+        if (filter === "NO_MEANING" && item.meaning) return false;
+        if (filter === "COVERED" && !coveredSet.has(lower)) return false;
+        if (filter === "UNCOVERED" && coveredSet.has(lower)) return false;
+        if (search && !lower.includes(search) && !(item.meaning || "").toLowerCase().includes(search)) return false;
+        return true;
+      });
+
+      const container = document.getElementById("wmWordListContainer");
+      if (filtered.length === 0) {
+        container.innerHTML = `<div class="py-10 text-center text-xs text-slate-400">当前筛选下暂无单词</div>`;
+        updateWmBatchDeleteBtn();
+        return;
+      }
+
+      container.innerHTML = filtered.map(item => {
+        const lower = item.word.toLowerCase();
+        const checked = wmSelectedWords.has(lower) ? "checked" : "";
+        const isCov = coveredSet.has(lower);
+        return `
+          <div class="flex items-center gap-2.5 py-2 px-2 hover:bg-slate-50 rounded-xl text-xs">
+            <input type="checkbox" ${checked} onchange="toggleWmWordSelection('${escapeHtml(lower)}')" class="rounded text-indigo-600" />
+            <div class="w-32 sm:w-40 shrink-0">
+              <span class="font-bold text-slate-800">${escapeHtml(item.word)}</span>
+              <span class="block text-[10px] text-violet-600">${splitSyllables(item.word)}</span>
+            </div>
+            <input type="text" value="${escapeHtml(item.meaning || "")}" placeholder="点击输入中文释义..." onchange="updateWordMeaningInGroup('${escapeHtml(gName)}', '${escapeHtml(lower)}', this.value)" class="flex-1 px-2.5 py-1 bg-white border border-slate-200 rounded-lg text-slate-700" />
+            <span class="text-[10px] px-1.5 py-0.5 rounded ${isCov ? "bg-indigo-50 text-indigo-600" : "bg-slate-100 text-slate-400"}">
+              ${isCov ? "已编故事" : "未生成"}
+            </span>
+            <button onclick="deleteSingleWordFromGroup('${escapeHtml(gName)}', '${escapeHtml(lower)}')" class="text-slate-400 hover:text-rose-600 px-1.5" title="删除此词">✕</button>
+          </div>
+        `;
+      }).join("");
+
+      updateWmBatchDeleteBtn();
+    }
+
+    function toggleWmWordSelection(lowerWord) {
+      if (wmSelectedWords.has(lowerWord)) wmSelectedWords.delete(lowerWord);
+      else wmSelectedWords.add(lowerWord);
+      updateWmBatchDeleteBtn();
+    }
+
+    function updateWmBatchDeleteBtn() {
+      const btn = document.getElementById("wmBatchDeleteBtn");
+      if (!btn) return;
+      btn.textContent = `批量删除 (${wmSelectedWords.size})`;
+      btn.disabled = wmSelectedWords.size === 0;
+    }
+
+    function toggleSelectAllFilteredWords() {
+      const gName = document.getElementById("wmGroupSelect").value;
+      const list = appState.groups[gName] || [];
+      if (wmSelectedWords.size === list.length) {
+        wmSelectedWords.clear();
+      } else {
+        list.forEach(i => wmSelectedWords.add(i.word.toLowerCase()));
+      }
+      renderWordManagerList();
+    }
+
+    function selectCoveredWordsInWm() {
+      const gName = document.getElementById("wmGroupSelect").value;
+      const coveredSet = getCoveredWordsSet(gName);
+      wmSelectedWords = new Set(coveredSet);
+      renderWordManagerList();
+      showToast(`已选中 ${wmSelectedWords.size} 个已生成过故事的单词`);
+    }
+
+    function batchDeleteSelectedWords() {
+      const gName = document.getElementById("wmGroupSelect").value;
+      if (wmSelectedWords.size === 0) return;
+      const before = appState.groups[gName].length;
+      appState.groups[gName] = appState.groups[gName].filter(i => !wmSelectedWords.has(i.word.toLowerCase()));
+      const deletedCount = before - appState.groups[gName].length;
+      wmSelectedWords.clear();
+      saveState();
+      renderWordManagerList();
+      renderAll();
+      showToast(`🗑️ 已删除 ${deletedCount} 个单词`);
+    }
+
+    function deleteSingleWordFromGroup(gName, lowerWord) {
+      appState.groups[gName] = (appState.groups[gName] || []).filter(i => i.word.toLowerCase() !== lowerWord);
+      wmSelectedWords.delete(lowerWord);
+      saveState();
+      renderWordManagerList();
+      renderAll();
+    }
+
+    function updateWordMeaningInGroup(gName, lowerWord, newMeaning) {
+      const target = (appState.groups[gName] || []).find(i => i.word.toLowerCase() === lowerWord);
+      if (target) {
+        target.meaning = newMeaning.trim();
+        saveState();
+        renderGroupWordBrowser();
+      }
+    }
+
+    async function addSingleWordToWmGroup() {
+      const gName = document.getElementById("wmGroupSelect").value;
+      const word = document.getElementById("wmNewWordInput").value.trim();
+      let meaning = document.getElementById("wmNewMeaningInput").value.trim();
+      if (!word) return;
+
+      document.getElementById("wmNewWordInput").value = "";
+      document.getElementById("wmNewMeaningInput").value = "";
+
+      let phonetic = "";
+      let phrase = "";
+      if (!meaning) {
+        showToast(`正在联网查询 ${word} 的释义...`);
+        const info = await lookupWordOnline(word);
+        meaning = info.meaning;
+        phonetic = info.phonetic;
+        phrase = info.phrase;
+      }
+
+      appState.groups[gName].unshift({ word, phonetic, meaning, phrase });
+      saveState();
+      renderWordManagerList();
+      renderAll();
+      showToast(`✅ 已添加 ${word}`);
+    }
+
+    function deleteCurrentWmGroup() {
+      const gName = document.getElementById("wmGroupSelect").value;
+      if (Object.keys(appState.groups).length <= 1) {
+        showToast("至少保留一个词库分组");
+        return;
+      }
+      delete appState.groups[gName];
+      appState.activeGroup = Object.keys(appState.groups)[0];
+      saveState();
+      closeModal("wordManagerModal");
+      renderAll();
+      showToast(`已删除分组「${gName}」`);
+    }
+
+    async function batchFillMissingMeaningsInWm() {
+      const gName = document.getElementById("wmGroupSelect").value;
+      const missing = (appState.groups[gName] || []).filter(i => !i.meaning);
+      if (missing.length === 0) {
+        showToast("本组所有单词均已有中文释义！");
+        return;
+      }
+      const btn = document.getElementById("wmAutoFillBtn");
+      btn.disabled = true;
+      const batch = missing.slice(0, 15); // 单次最多连续查询15词防止限流
+      for (let i = 0; i < batch.length; i++) {
+        btn.textContent = `⏳ 补全中 (${i + 1}/${batch.length})...`;
+        const info = await lookupWordOnline(batch[i].word);
+        if (info.meaning) {
+          batch[i].meaning = info.meaning;
+          if (info.phonetic) batch[i].phonetic = info.phonetic;
+          if (info.phrase) batch[i].phrase = info.phrase;
+        }
+      }
+      btn.disabled = false;
+      btn.textContent = "🌐 一键网络补全本组缺失释义";
+      saveState();
+      renderWordManagerList();
+      renderAll();
+      showToast(`✅ 已自动补全 ${batch.length} 个单词的释义`);
+    }
+
+    // =========================================================================
+    // 8. 故事生成引擎（支持三大风格分类、融入记忆短语、整组拆分为多篇）
+    // =========================================================================
+    function openGeneratorModal(defaultMode = "single") {
+      renderGroupSelectors();
+      document.getElementById("genGroupSelect").value = appState.activeGroup;
+      document.getElementById("genScopeMode").value = defaultMode;
+      updateGenPreviewInfo();
+      openModal("generatorModal");
+    }
+
+    function selectStyleCategory(cat) {
+      appState.customStyleCategory = cat;
+      ["story", "exam", "custom"].forEach(c => {
+        const btn = document.getElementById(`styleCat_${c}`);
+        if (c === cat) {
+          btn.className = "style-cat-btn py-2 px-2 text-xs font-semibold rounded-xl border transition bg-indigo-600 text-white border-indigo-600";
+        } else {
+          btn.className = "style-cat-btn py-2 px-2 text-xs font-semibold rounded-xl border transition bg-white text-slate-700 border-slate-200";
+        }
+      });
+      document.getElementById("subStyleStoryBox").classList.toggle("hidden", cat !== "story");
+      document.getElementById("subStyleExamBox").classList.toggle("hidden", cat !== "exam");
+      document.getElementById("subStyleCustomBox").classList.toggle("hidden", cat !== "custom");
+    }
+
+    function getSelectedStyleText() {
+      const cat = appState.customStyleCategory || "story";
+      if (cat === "story") {
+        return `故事类 · ${document.getElementById("storySubStyle").value}`;
+      }
+      if (cat === "exam") {
+        return `考试类 · ${document.getElementById("examSubStyle").value}`;
+      }
+      const custom = document.getElementById("customStyleInput").value.trim();
+      return `自定义 · ${custom || "趣味情景短文"}`;
+    }
+
+    function updateGenPreviewInfo() {
+      const gName = document.getElementById("genGroupSelect").value;
+      const mode = document.getElementById("genScopeMode").value;
+      const perArticle = parseInt(document.getElementById("genWordCount").value, 10) || 20;
+      const words = appState.groups[gName] || [];
+      const coveredSet = getCoveredWordsSet(gName);
+      const uncovered = words.filter(w => !coveredSet.has(w.word.toLowerCase()));
+      const targetPool = uncovered.length > 0 ? uncovered : words;
+
+      const banner = document.getElementById("genPreviewBanner");
+      if (mode === "single") {
+        const count = Math.min(perArticle, targetPool.length);
+        banner.textContent = `将优先从「${gName}」未覆盖单词中抽取 ${count} 个词生成 1 篇文章（当前剩余未覆盖：${uncovered.length} 词）。`;
+      } else {
+        const totalArticles = Math.max(1, Math.ceil(targetPool.length / perArticle));
+        banner.textContent = `整组拆分全覆盖：剩余 ${targetPool.length} 词 ÷ 每篇 ${perArticle} 词 = 将自动连载生成 ${totalArticles} 篇文章，完整覆盖本组所有单词！`;
+      }
+    }
+
+    async function generateOneArticleWithAI(gName, wordItems, styleLabel, includePhrases, customPhrases, partIndex, totalParts, prevSummary) {
+      // 仅向AI提供英文单词（不暴露中文释义到正文中，防止AI在英文旁直接括号写出中文翻译）
+      const wordListStr = wordItems.map(w => w.word).join(", ");
+      const apiKey = "";
+      const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${apiKey}`;
+
+      const prompt = `你是一位精通英语教学的双语作家。请将以下英语单词全部自然地编入一篇连贯有趣的中文故事/文章中（采用“中文叙述中自然嵌入英文目标单词”的沉浸式写法，例如：小狐狸决定 abandon 睡懒觉的坏习惯...）：
+
+【目标单词列表（必须100%全部包含，保持原词拼写）】：
+${wordListStr}
+
+【极其重要的防剧透规则】：
+1. 文章正文中 **绝对禁止** 在英文单词或短语后面用括号写出中文翻译或释义（严禁出现如 "abandon（放弃）" 或 "abandon (放弃)" 这样的写法），必须让学习者自己通过上下文猜测，点击单词后才查看中文释义！
+2. 记忆短语列表（phrases）也只输出纯英文短语搭配，不要附带中文翻译。
+
+【文章风格要求】：${styleLabel}
+${totalParts > 1 ? `【连载进度】：这是整组词库拆分连载的第 ${partIndex} 篇（共 ${totalParts} 篇）。${prevSummary ? `前情提要：${prevSummary}` : ""}` : ""}
+${includePhrases ? `【记忆短语要求】：在文章中自然融入3~5个包含上述目标单词的实用英语短语搭配${customPhrases ? `（请务必包含这些短语：${customPhrases}）` : ""}（只保留英文，不加中文翻译），并在 JSON 的 phrases 字段中列出这些纯英文短语。` : ""}
+
+请严格按以下 JSON 格式返回，不要输出任何额外解释：
+{
+  "title": "文章标题（中文）",
+  "content": "完整的语境故事/短文（中文叙述中自然嵌入所有英文目标单词，严禁在英文单词旁写中文释义）",
+  "phrases": ["phrase 1", "phrase 2", "phrase 3"],
+  "summary": "一句话概括本篇剧情（用于下一篇连载衔接）"
+}`;
+
+      try {
+        const resp = await fetch(apiUrl, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            contents: [{ parts: [{ text: prompt }] }],
+            generationConfig: { responseMimeType: "application/json" }
+          })
+        });
+        if (resp.ok) {
+          const data = await resp.json();
+          const rawTxt = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+          if (rawTxt) {
+            const parsed = JSON.parse(rawTxt);
+            // 二次净化：去除可能意外出现的括号中文翻译，确保必须点击单词才显示中文释义
+            const cleanContent = (parsed.content || "").replace(/[（(][^）)]*[\u4e00-\u9fa5]+[^）)]*[）)]/g, "");
+            const cleanPhrases = Array.isArray(parsed.phrases)
+              ? parsed.phrases.map(p => String(p).replace(/[（(][^）)]*[\u4e00-\u9fa5]+[^）)]*[）)]/g, "").trim()).filter(Boolean)
+              : [];
+            return {
+              id: `story_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`,
+              groupName: gName,
+              title: parsed.title || `故事 ${partIndex}`,
+              styleLabel,
+              content: cleanContent,
+              targetWords: wordItems.map(w => w.word),
+              phrases: cleanPhrases,
+              summary: parsed.summary || "",
+              createdAt: Date.now()
+            };
+          }
+        }
+      } catch (e) {
+        console.warn("AI生成降级为本地智能串联:", e);
+      }
+
+      // 离线/异常兜底模板生成：同样严格不在正文中泄露中文释义，需点击查看
+      const sentences = wordItems.map((w, i) => {
+        return i % 2 === 0
+          ? `在探索的过程中，主角遇到了需要 ${w.word} 的关键时刻，于是结合 ${w.word} in practice 顺利化解了难题。`
+          : `随后局面发生了新变化，大家围绕 ${w.word} 展开了深入讨论并稳步推进了计划。`;
+      });
+      return {
+        id: `story_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`,
+        groupName: gName,
+        title: `故事 ${partIndex} · ${styleLabel.split("·")[0].trim()}词汇篇`,
+        styleLabel,
+        content: sentences.join("\n"),
+        targetWords: wordItems.map(w => w.word),
+        phrases: wordItems.slice(0, 4).map(w => `${w.word} in context`),
+        summary: "",
+        createdAt: Date.now()
+      };
+    }
+
+    window.fetchOnlineMeaningForPopWord = async function fetchOnlineMeaningForPopWord() {
+      if (!currentPopWordObj?.word) return;
+      const word = currentPopWordObj.word;
+      const btn = document.getElementById("popDictLookupBtn");
+      const meaningEl = document.getElementById("popMeaning");
+      if (btn) btn.textContent = "⏳ 查询中...";
+      if (meaningEl && !currentPopWordObj.meaning) {
+        meaningEl.textContent = "正在联网查询中文释义...";
+      }
+
+      const info = await lookupWordOnline(word);
+      if (btn) btn.textContent = "🌐 网络词典查义";
+
+      currentPopWordObj.phonetic = info.phonetic || currentPopWordObj.phonetic;
+      currentPopWordObj.meaning = info.meaning;
+      currentPopWordObj.phrase = info.phrase || currentPopWordObj.phrase;
+
+      // 同步回当前词库与生词本
+      const list = appState.groups[appState.activeGroup] || [];
+      const found = list.find(i => i.word.toLowerCase() === word.toLowerCase());
+      if (found) {
+        found.meaning = currentPopWordObj.meaning;
+        if (currentPopWordObj.phonetic) found.phonetic = currentPopWordObj.phonetic;
+        if (currentPopWordObj.phrase) found.phrase = currentPopWordObj.phrase;
+      }
+      if (appState.starredWords[word.toLowerCase()]) {
+        appState.starredWords[word.toLowerCase()].meaning = currentPopWordObj.meaning;
+        appState.starredWords[word.toLowerCase()].phonetic = currentPopWordObj.phonetic;
+        appState.starredWords[word.toLowerCase()].phrase = currentPopWordObj.phrase;
+      }
+      saveState();
+
+      if (document.getElementById("popWordTitle")?.textContent.toLowerCase() === word.toLowerCase()) {
+        document.getElementById("popPhonetic").textContent = currentPopWordObj.phonetic || "";
+        document.getElementById("popMeaning").textContent = currentPopWordObj.meaning;
+        if (currentPopWordObj.phrase) {
+          document.getElementById("popPhraseBox").classList.remove("hidden");
+          document.getElementById("popPhraseText").textContent = currentPopWordObj.phrase;
+        }
+      }
+      renderGroupWordBrowser();
+    };
+
+    async function executeStoryGeneration() {
+      const gName = document.getElementById("genGroupSelect").value;
+      const mode = document.getElementById("genScopeMode").value;
+      const perArticle = parseInt(document.getElementById("genWordCount").value, 10) || 20;
+      const includePhrases = document.getElementById("includePhrasesCheck").checked;
+      const customPhrases = (document.getElementById("customPhrasesInput")?.value || "").trim();
+      const serialConnect = document.getElementById("serialConnectCheck").checked;
+      const styleLabel = getSelectedStyleText();
+
+      const words = appState.groups[gName] || [];
+      if (words.length === 0) {
+        showToast("当前词库为空，请先导入单词");
+        return;
+      }
+
+      const coveredSet = getCoveredWordsSet(gName);
+      const uncovered = words.filter(w => !coveredSet.has(w.word.toLowerCase()));
+      const pool = uncovered.length > 0 ? uncovered : words;
+
+      const btn = document.getElementById("startGenerateBtn");
+      btn.disabled = true;
+
+      const chunks = [];
+      if (mode === "single") {
+        chunks.push(pool.slice(0, perArticle));
+      } else {
+        for (let i = 0; i < pool.length; i += perArticle) {
+          chunks.push(pool.slice(i, i + perArticle));
+        }
+      }
+
+      let prevSummary = "";
+      let firstNewId = null;
+
+      for (let idx = 0; idx < chunks.length; idx++) {
+        btn.innerHTML = `<span>⏳ 正在生成第 ${idx + 1}/${chunks.length} 篇...</span>`;
+        const storyObj = await generateOneArticleWithAI(
+          gName,
+          chunks[idx],
+          styleLabel,
+          includePhrases,
+          customPhrases,
+          idx + 1,
+          chunks.length,
+          serialConnect ? prevSummary : ""
+        );
+        appState.stories.push(storyObj);
+        if (!firstNewId) firstNewId = storyObj.id;
+        prevSummary = storyObj.summary || "";
+      }
+
+      btn.disabled = false;
+      btn.innerHTML = `<span>🚀 开始生成</span>`;
+
+      appState.activeGroup = gName;
+      if (firstNewId) appState.activeStoryId = firstNewId;
+      saveState();
+      closeModal("generatorModal");
+      renderAll();
+      showToast(`✨ 成功生成 ${chunks.length} 篇语境文章！`);
+    }
+
+    function deleteCurrentStory() {
+      const idx = appState.stories.findIndex(s => s.id === appState.activeStoryId);
+      if (idx === -1) return;
+      appState.stories.splice(idx, 1);
+      saveState();
+      renderAll();
+      showToast("已删除当前文章");
+    }
+
+    // =========================================================================
+    // 9. 导出为 Word (.doc) / PDF / TXT
+    // =========================================================================
+    function exportCurrentStory(format) {
+      const story = appState.stories.find(s => s.id === appState.activeStoryId);
+      if (!story) {
+        showToast("当前没有可导出的文章");
+        return;
+      }
+
+      const wordList = (story.targetWords || []).map(w => {
+        const entry = findWordEntryInGroup(w, story.groupName);
+        return `${w} [${splitSyllables(w)}] ${entry?.phonetic || ""} — ${entry?.meaning || ""}`;
+      });
+
+      if (format === "txt") {
+        const txt = [
+          `【${story.title}】`,
+          `词库分组：${story.groupName} | 风格：${story.styleLabel || ""}`,
+          `\n---------------- 正文 ----------------\n`,
+          story.content,
+          `\n---------------- 记忆短语 ----------------\n`,
+          ...(story.phrases || []),
+          `\n---------------- 本篇词汇表（含音节拆分） ----------------\n`,
+          ...wordList
+        ].join("\n");
+
+        downloadBlob(new Blob([txt], { type: "text/plain;charset=utf-8" }), `${story.title}.txt`);
+        showToast("📝 已导出 TXT 文件");
+        return;
+      }
+
+      if (format === "word") {
+        const htmlDoc = `
+          <html xmlns:o='urn:schemas-microsoft-com:office:office' xmlns:w='urn:schemas-microsoft-com:office:word' xmlns='http://www.w3.org/TR/REC-html40'>
+          <head><meta charset='utf-8'><title>${escapeHtml(story.title)}</title></head>
+          <body style="font-family: 'Microsoft YaHei', sans-serif; line-height: 1.8; padding: 20px;">
+            <h1 style="color: #312e81;">${escapeHtml(story.title)}</h1>
+            <p style="color: #64748b; font-size: 12px;">词库：${escapeHtml(story.groupName)} ｜ 风格：${escapeHtml(story.styleLabel || "")}</p>
+            <hr/>
+            ${story.content.split(/\n+/).map(p => `<p style="font-size: 14px;">${escapeHtml(p)}</p>`).join("")}
+            <h3 style="color: #4338ca; margin-top: 24px;">💡 记忆短语搭配</h3>
+            <ul>${(story.phrases || []).map(p => `<li>${escapeHtml(p)}</li>`).join("")}</ul>
+            <h3 style="color: #4338ca; margin-top: 24px;">📚 本篇核心单词（含音节拆分）</h3>
+            <table border="1" cellspacing="0" cellpadding="6" style="border-collapse: collapse; width: 100%; font-size: 13px;">
+              <tr style="background: #f1f5f9;"><th>单词</th><th>音节拆分</th><th>中文释义</th></tr>
+              ${(story.targetWords || []).map(w => {
+                const entry = findWordEntryInGroup(w, story.groupName);
+                return `<tr><td><b>${escapeHtml(w)}</b></td><td>${splitSyllables(w)}</td><td>${escapeHtml(entry?.meaning || "")}</td></tr>`;
+              }).join("")}
+            </table>
+          </body>
+          </html>
+        `;
+        downloadBlob(new Blob([htmlDoc], { type: "application/msword;charset=utf-8" }), `${story.title}.doc`);
+        showToast("📄 已导出 Word (.doc) 文档");
+        return;
+      }
+
+      if (format === "pdf") {
+        const printArea = document.getElementById("printExportArea");
+        printArea.classList.remove("hidden");
+        printArea.innerHTML = `
+          <h1 style="font-size: 22px; font-weight: bold; margin-bottom: 6px;">${escapeHtml(story.title)}</h1>
+          <p style="font-size: 12px; color: #666; margin-bottom: 16px;">词库：${escapeHtml(story.groupName)} | 风格：${escapeHtml(story.styleLabel || "")}</p>
+          <div style="font-size: 15px; line-height: 2;">
+            ${story.content.split(/\n+/).map(p => `<p style="margin-bottom: 12px;">${escapeHtml(p)}</p>`).join("")}
+          </div>
+          <h3 style="font-size: 15px; font-weight: bold; margin-top: 20px;">本篇词汇与音节拆分：</h3>
+          <p style="font-size: 12px; line-height: 1.8;">${wordList.map(escapeHtml).join("； ")}</p>
+        `;
+        window.print();
+        setTimeout(() => printArea.classList.add("hidden"), 500);
+      }
+    }
+
+    function downloadBlob(blob, filename) {
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }
+
+    // 一键保存完整离线网页：修复原文件中未结束的模板字符串
+    window.downloadStandaloneOfflineApp = function downloadStandaloneOfflineApp() {
+      try {
+        saveState();
+        const serializedState = JSON.stringify(appState).replace(/<\/script>/gi, "<\\/script>");
+        let fullHtml = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
+        const injectScript = '<script>window.__PRELOADED_WORDSTORY_STATE__ = ' + serializedState + ';<\\/script>';
+        fullHtml = fullHtml.replace('</body>', injectScript + '</body>');
+        downloadBlob(new Blob([fullHtml], { type: 'text/html;charset=utf-8' }), 'WordStory_离线版.html');
+        showToast('已导出完整离线网页');
+      } catch (error) {
+        console.error('导出离线网页失败：', error);
+        showToast('导出失败，请重试');
+      }
+    };
+
+</script>
+
+</body></html>
